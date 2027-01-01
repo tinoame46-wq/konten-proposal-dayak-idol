@@ -1,0 +1,30 @@
+NASKAH VOICE OVER · VIDEO "GELOMBANG 1 RESMI DITUTUP"
+Dayak Idol Season 2 · TikTok/Reels 9:16 · target ±45 detik
+
+========================================================
+CARA MEMBUAT DI GOOGLE AI STUDIO (sama seperti sebelumnya)
+========================================================
+1. Buka aistudio.google.com → menu Audio (Generate speech).
+2. Model: Gemini 3.8 Flash TTS.
+3. Voice: Kira (atau suara perempuan lain yang ceria).
+4. Kolom gaya/instruksi (Style instructions), tempel ini:
+   Bacakan dalam bahasa Indonesia dengan suara perempuan yang ceria, energik, dan penuh semangat, seperti host acara pencarian bakat. Tempo sedang agak cepat, beri penekanan pada kata "resmi ditutup", "terima kasih", dan "luar biasa".
+5. Kolom teks: tempel NASKAH di bawah (tanpa judul dan garis).
+   Pastikan tidak ada tag aneh seperti <argh> yang ikut tertempel.
+6. Klik Run → dengarkan → klik ikon download di samping timer.
+7. Kirim file .wav-nya ke saya, nanti saya gabungkan dengan video.
+
+========================================================
+NASKAH (tempel mulai dari baris di bawah ini)
+========================================================
+Gelombang satu Dayak Idol Season dua, resmi ditutup!
+
+Terima kasih untuk dua puluh dua pendaftar pertama yang sudah berani melangkah. Empat belas peserta kategori Umum, dan delapan bintang cilik kategori Junior.
+
+Kalian luar biasa! Dari Sanggau, Sintang, Sekadau, Pontianak, Melawi, Kubu Raya, Bengkayang, Ketapang, Kapuas Hulu, sampai Landak.
+
+Sekarang saatnya pilih lagumu, latihan, dan siapkan video audisi terbaik.
+
+Belum daftar? Tenang! Pendaftaran gelombang berikutnya sudah dibuka sampai tiga Januari dua ribu dua puluh tujuh, di daftar titik dayakidol titik com.
+
+Dayak Idol Season dua. Saatnya suaramu bersinar!

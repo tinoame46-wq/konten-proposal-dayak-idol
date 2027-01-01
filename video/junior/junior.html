@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Dayak Idol Junior</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Baloo+2:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000}
+#v{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:Fredoka,sans-serif;color:#fff;background:#c2183a}
+.L{position:absolute;inset:0}.ab{position:absolute}.cx{left:0;right:0;text-align:center}
+.bg{background:radial-gradient(70% 45% at 50% 38%,#ff5a7a,#d3304b 45%,#8f1229)}
+.sun{position:absolute;left:50%;top:40%;width:3200px;height:3200px;margin:-1600px 0 0 -1600px;background:repeating-conic-gradient(rgba(255,255,255,.09) 0 10deg,transparent 10deg 20deg)}
+.dots{opacity:.18;background-image:radial-gradient(circle,#fff 5px,transparent 6px);background-size:70px 70px}
+.bal{position:absolute;width:120px;height:150px;border-radius:50% 50% 48% 48%;box-shadow:inset -14px -18px 0 rgba(0,0,0,.12),inset 12px 12px 0 rgba(255,255,255,.35)}
+.bal::after{content:"";position:absolute;left:58px;top:148px;width:3px;height:160px;background:rgba(255,255,255,.6)}
+.cf{position:absolute;width:22px;height:34px;border-radius:5px}
+.big{font-family:"Baloo 2",cursive;font-weight:800;line-height:.95;text-shadow:0 8px 0 #7a0c22,0 16px 30px rgba(0,0,0,.35)}
+.yel{color:#ffd84a}
+.bub{display:inline-block;background:#fff;color:#c2183a;font-weight:700;font-size:58px;padding:22px 46px;border-radius:60px;position:relative;box-shadow:0 12px 0 rgba(0,0,0,.15)}
+.bub::after{content:"";position:absolute;left:90px;bottom:-30px;border:20px solid transparent;border-top:24px solid #fff;border-left:22px solid #fff}
+.pill{display:inline-block;font-weight:700;font-size:40px;padding:14px 34px;border-radius:99px;background:#ffd84a;color:#7a0c22;box-shadow:0 8px 0 #c79a00}
+.card{position:absolute;left:70px;right:70px;height:230px;border-radius:44px;background:#fff;color:#3a0610;display:flex;align-items:center;gap:34px;padding:0 40px;box-shadow:0 14px 0 rgba(0,0,0,.18)}
+.card .ic{flex:none;width:160px;height:160px;border-radius:40px;display:grid;place-items:center}
+.card .ic svg{width:100px;height:100px}
+.card b{display:block;font-family:"Baloo 2";font-weight:800;font-size:58px;line-height:1;color:#c2183a}
+.card span{display:block;font-weight:600;font-size:36px;margin-top:8px;color:#6b2a37}
+.card .no{position:absolute;right:-16px;top:-22px;width:90px;height:90px;border-radius:50%;background:#ffd84a;color:#7a0c22;font:800 54px/90px "Baloo 2";text-align:center;box-shadow:0 6px 0 #c79a00}
+.pol{position:absolute;width:300px;background:#fff;border-radius:26px;padding:14px 14px 18px;color:#3a0610;text-align:center;box-shadow:0 14px 0 rgba(0,0,0,.18)}
+.pol img{width:272px;height:272px;border-radius:18px;object-fit:cover;display:block}
+.pol b{display:block;font-weight:700;font-size:31px;line-height:1.05;margin-top:12px;min-height:66px;display:flex;align-items:center;justify-content:center}
+.pol span{display:block;font-weight:600;font-size:24px;color:#a0213b;margin-top:4px}
+.pol i{position:absolute;left:-14px;top:-14px;width:72px;height:72px;border-radius:50%;background:#ffd84a;color:#7a0c22;font:800 38px/72px "Baloo 2";font-style:normal;box-shadow:0 5px 0 #c79a00}
+.st{display:flex;align-items:center;gap:24px;margin:0 80px 22px;padding:20px 28px;border-radius:34px;background:#fff;color:#3a0610;box-shadow:0 10px 0 rgba(0,0,0,.18)}
+.st i{flex:none;width:84px;height:84px;border-radius:50%;background:#ffd84a;color:#7a0c22;font:800 52px/84px "Baloo 2";text-align:center;font-style:normal}
+.st span{font-weight:700;font-size:38px;line-height:1.15}
+.qrb{display:inline-block;background:#fff;border-radius:40px;padding:24px;box-shadow:0 0 0 10px #ffd84a,0 16px 0 10px #c79a00}
+.qrb img{display:block;width:380px;height:380px}
+.star{position:absolute;width:420px;height:420px;left:50%;top:880px;margin-left:-210px}
+.flash{background:#fff;opacity:0}
+</style></head><body>
+<div id="v">
+ <div class="L bg"></div>
+ <div class="sun" id="sun"></div>
+ <div class="L dots" id="dots"></div>
+ <div class="L" id="balloons">
+  <div class="bal" id="ba1" style="left:40px;top:1500px;background:#ffd84a"></div>
+  <div class="bal" id="ba2" style="left:880px;top:1650px;background:#4ac8ff"></div>
+  <div class="bal" id="ba3" style="left:760px;top:1900px;background:#7be07b"></div>
+  <div class="bal" id="ba4" style="left:180px;top:2050px;background:#b48cff"></div>
+ </div>
+
+ <!-- S1 -->
+ <div class="L" id="s1">
+  <img src="logo.png" class="ab" id="lg" style="left:50%;top:170px;height:420px;margin-left:-128px;filter:drop-shadow(0 12px 0 rgba(0,0,0,.2))">
+  <div class="ab cx" id="h1" style="top:660px"><span class="bub">Halo, teman-teman! 👋</span></div>
+  <div class="ab cx big" id="h2" style="top:840px;font-size:120px">Suka nyanyi?</div>
+  <div class="ab cx" id="h3" style="top:1010px"><div class="big" style="font-size:90px">Yuk, ikut</div><div class="big yel" style="font-size:150px">DAYAK IDOL</div><div class="big" style="font-size:170px;color:#fff">JUNIOR!</div></div>
+ </div>
+
+ <!-- S2 -->
+ <div class="L" id="s2">
+  <div class="ab cx" id="k0" style="top:190px"><div class="big" style="font-size:72px">Kenapa harus ikut</div><div class="big yel" style="font-size:108px">Dayak Idol Junior?</div></div>
+  <div class="card" id="r1" style="top:520px"><div class="no">1</div><div class="ic" style="background:#ffe9a8"><svg viewBox="0 0 24 24" fill="#f5b70a" stroke="#c27a00" stroke-width="1.2" stroke-linejoin="round"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg></div><div><b>Panggung profesional</b><span>Dinilai juri berpengalaman</span></div></div>
+  <div class="card" id="r2" style="top:790px"><div class="no">2</div><div class="ic" style="background:#cdeeff"><svg viewBox="0 0 24 24" fill="none" stroke="#1d8fd1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z" fill="#ff6b8b" stroke="#d3304b"/></svg></div><div><b>Makin berani</b><span>dan makin percaya diri</span></div></div>
+  <div class="card" id="r3" style="top:1060px"><div class="no">3</div><div class="ic" style="background:#d9f7d9"><svg viewBox="0 0 24 24" fill="none" stroke="#2f9e44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3" fill="#7be07b"/><circle cx="18" cy="16" r="3" fill="#7be07b"/></svg></div><div><b>Belajar lagu Dayak</b><span>Ikut menjaga budaya kita</span></div></div>
+  <div class="card" id="r4" style="top:1330px"><div class="no">4</div><div class="ic" style="background:#eadfff"><svg viewBox="0 0 24 24" fill="none" stroke="#7a4fd6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3.5" fill="#b48cff"/><circle cx="16.5" cy="9" r="3" fill="#b48cff"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6M13 14.5c.9-.4 2-.6 3.5-.6 3 0 5.5 2.2 5.5 5.6"/></svg></div><div><b>Pengalaman seru</b><span>Teman baru dari se-Kalbar</span></div></div>
+ </div>
+
+ <!-- S3 -->
+ <div class="L" id="s3">
+  <div class="ab cx" id="b1" style="top:300px"><div class="big" style="font-size:96px">Bakat harus diasah</div><div class="big yel" style="font-size:150px">SEJAK KECIL!</div></div>
+  <svg class="star" id="bs" viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z" fill="#ffd84a" stroke="#fff" stroke-width=".8" stroke-linejoin="round"/></svg>
+  <div class="ab cx" id="b2" style="top:1380px"><span class="pill" style="font-size:52px">Makin cepat mulai, makin bersinar ✨</span></div>
+ </div>
+
+ <!-- S4 -->
+ <div class="L" id="s4">
+  <div class="ab cx" id="p0" style="top:190px"><div class="big" style="font-size:80px">Teman-teman ini</div><div class="big yel" style="font-size:108px">sudah daftar lho!</div></div>
+  <div class="pol" id="p1" style="left:70px;top:480px;transform:rotate(-4deg)"><i>1</i><img src="foto/j1.jpg"><b>Jolly Jeanne</b><span>No. 1 · Pontianak</span></div>
+  <div class="pol" id="p2" style="left:390px;top:500px;transform:rotate(3deg)"><i>2</i><img src="foto/j2.jpg"><b>Aurea Laura Agnesi</b><span>No. 2 · Sintang</span></div>
+  <div class="pol" id="p3" style="left:710px;top:480px;transform:rotate(-3deg)"><i>3</i><img src="foto/j3.jpg"><b>Gregoria Frincessa L. P.</b><span>No. 3 · Ketapang</span></div>
+  <div class="pol" id="p4" style="left:230px;top:960px;transform:rotate(3deg)"><i>4</i><img src="foto/j4.jpg"><b>Febrianus Reza</b><span>No. 4 · Kapuas Hulu</span></div>
+  <div class="pol" id="p5" style="left:550px;top:980px;transform:rotate(-3deg)"><i>5</i><img src="foto/j5.jpg"><b>Andini Susanti</b><span>No. 5 · Sintang</span></div>
+  <div class="ab cx" id="p6" style="top:1460px"><span class="bub" style="font-size:54px">Kamu kapan? 😉</span></div>
+ </div>
+
+ <!-- S5 -->
+ <div class="L" id="s5">
+  <div class="ab cx" id="c0" style="top:180px"><div class="big" style="font-size:80px">Cara daftar</div><div class="big yel" style="font-size:110px">bareng Ayah/Ibu</div></div>
+  <div class="ab cx" id="c1" style="top:470px"><div class="qrb"><img src="qr.png"></div></div>
+  <div class="ab cx big" id="c2" style="top:940px;font-size:60px">daftar.dayakidol.com</div>
+  <div class="ab" style="left:0;right:0;top:1060px">
+   <div class="st" id="t1"><i>1</i><span>Scan QR / buka situsnya</span></div>
+   <div class="st" id="t2"><i>2</i><span>Isi formulir & unggah bukti transfer</span></div>
+   <div class="st" id="t3"><i>3</i><span>Pilih lagu Dayak kesukaanmu 🎵</span></div>
+  </div>
+ </div>
+
+ <!-- S6 -->
+ <div class="L" id="s6">
+  <div class="ab cx" id="e1" style="top:170px"><span class="pill" style="font-size:44px">Usia 7–16 tahun · Solo · Rp50.000</span></div>
+  <div class="ab cx" id="e2" style="top:290px"><div class="big" style="font-size:84px">Gelombang 1 ditutup</div><div class="big yel" style="font-size:132px">20 DESEMBER!</div></div>
+  <div class="ab cx big" id="e3" style="top:610px;font-size:96px">Yuk, daftar sekarang!</div>
+  <div class="ab cx" id="e4" style="top:820px"><div style="display:inline-flex;align-items:center;gap:30px;background:#fff;border-radius:40px;padding:22px 40px 22px 22px;color:#3a0610;box-shadow:0 14px 0 rgba(0,0,0,.2)"><img src="qr.png" style="width:300px;height:300px"><div style="text-align:left"><div style="font:800 62px/1 'Baloo 2';color:#c2183a">DAFTAR<br>SEKARANG!</div><div style="font-weight:700;font-size:32px;margin-top:14px">daftar.dayakidol.com</div><div style="font-weight:600;font-size:28px;margin-top:6px;color:#6b2a37">WA 0821-7888-898</div></div></div></div>
+  <img src="logo.png" class="ab" id="e5" style="left:50%;top:1230px;height:260px;margin-left:-79px">
+  <div class="ab cx" id="e6" style="top:1520px;font-weight:700;font-size:32px;letter-spacing:3px">@dayakidol · #DayakIdolJunior</div>
+ </div>
+ <div class="L" id="conf"></div>
+ <div class="L flash" id="fl"></div>
+</div>
+<script>
+const T=58,P=.5;const bt=k=>k*P;
+const $=s=>document.querySelector(s);
+function anim(sel,kf,s,d,e='cubic-bezier(.2,.8,.2,1)',f='both'){document.querySelectorAll(sel).forEach(el=>el.animate(kf,{delay:s*1000,duration:d*1000,fill:f,easing:e}))}
+function win(sel,s,e,fi=.2,fo=.2){const k=[{opacity:0,offset:0}];if(s>0)k.push({opacity:0,offset:s/T});k.push({opacity:1,offset:Math.min((s+fi)/T,1)});if(e<T){k.push({opacity:1,offset:(e-fo)/T});k.push({opacity:0,offset:e/T});k.push({opacity:0,offset:1});}else k.push({opacity:1,offset:1});
+ document.querySelectorAll(sel).forEach(el=>el.animate(k,{duration:T*1000,fill:'both'}))}
+const bounce=(sel,s,rot=0)=>anim(sel,[{opacity:0,transform:`scale(0) rotate(${rot-20}deg)`},{opacity:1,transform:`scale(1.18) rotate(${rot+4}deg)`,offset:.55},{transform:`scale(.92) rotate(${rot-2}deg)`,offset:.78},{opacity:1,transform:`scale(1) rotate(${rot}deg)`}],s,.6,'ease-out');
+const drop=(sel,s)=>anim(sel,[{opacity:0,transform:'translateY(-500px)'},{opacity:1,transform:'translateY(30px)',offset:.6},{transform:'translateY(-14px)',offset:.8},{opacity:1,transform:'none'}],s,.7,'ease-out');
+const slide=(sel,s,dx)=>anim(sel,[{opacity:0,transform:`translateX(${dx}px) rotate(${dx>0?8:-8}deg)`},{opacity:1,transform:'translateX(0) rotate(0)',offset:.7},{opacity:1,transform:'none'}],s,.55,'cubic-bezier(.3,1.5,.5,1)');
+const fx=(s,o=.6)=>anim('#fl',[{opacity:0},{opacity:o,offset:.15},{opacity:0}],s,.35,'ease-out','none');
+const wob=(sel,s,d)=>document.querySelectorAll(sel).forEach(el=>el.animate([{transform:'rotate(-3deg) scale(1)'},{transform:'rotate(3deg) scale(1.04)'}],{delay:s*1000,duration:P*2000,iterations:Math.ceil(d/(P*2)),direction:'alternate',easing:'ease-in-out',composite:'add'}));
+const S2=6,S3=26,S4=30,S5=40,S6=48;
+win('#s1',0,S2,.05);win('#s2',S2,S3);win('#s3',S3,S4);win('#s4',S4,S5);win('#s5',S5,S6);win('#s6',S6,T);
+anim('#sun',[{transform:'rotate(0)'},{transform:'rotate(120deg)'}],0,T,'linear');
+anim('#dots',[{backgroundPosition:'0 0'},{backgroundPosition:'0 -700px'}],0,T,'linear');
+[['#ba1',0],['#ba2',3],['#ba3',8],['#ba4',13]].forEach(([id,o],i)=>document.querySelector(id).animate([{transform:'translate(0,0)'},{transform:`translate(${i%2?-60:60}px,-2600px)`}],{duration:22000,delay:o*1000,iterations:Infinity,easing:'linear'}));
+// confetti
+const C=$('#conf');const cols=['#ffd84a','#4ac8ff','#7be07b','#b48cff','#fff','#ff9f43'];
+let seed=5;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+for(let i=0;i<70;i++){const d=document.createElement('div');d.className='cf';d.style.left=(rnd()*1080)+'px';d.style.top='-60px';d.style.background=cols[i%6];C.appendChild(d);
+ for(const st of [0,S4,S6]){d.animate([{transform:`translate(0,0) rotate(0)`,opacity:1},{transform:`translate(${(rnd()-.5)*300}px,${2050}px) rotate(${rnd()*900}deg)`,opacity:1}],{delay:(st+rnd()*1.2)*1000,duration:(2.6+rnd()*1.6)*1000,easing:'cubic-bezier(.3,.1,.6,1)',fill:'none'})}}
+// S1
+drop('#lg',.1);bounce('#h1',bt(2));bounce('#h2',bt(4));bounce('#h3',bt(8));fx(bt(8),.5);
+// S2
+bounce('#k0',S2+.05);slide('#r1',8,-900);slide('#r2',14,900);slide('#r3',18,-900);slide('#r4',22,900);
+[8,14,18,22].forEach((t,i)=>anim(`#r${i+1} .ic`,[{transform:'scale(1) rotate(0)'},{transform:'scale(1.2) rotate(-10deg)'},{transform:'scale(1) rotate(0)'}],t+.6,.5,'ease-out','none'));
+// S3
+bounce('#b1',S3+.05);anim('#bs',[{opacity:0,transform:'scale(.1) rotate(-180deg)'},{opacity:1,transform:'scale(1.15) rotate(10deg)',offset:.7},{opacity:1,transform:'scale(1) rotate(0)'}],S3+1,1.3,'ease-out');
+anim('#bs',[{filter:'drop-shadow(0 0 0 #fff)'},{filter:'drop-shadow(0 0 60px #fff6b0)'},{filter:'drop-shadow(0 0 10px #fff)'}],S3+2.2,1.5,'ease-in-out','forwards');
+bounce('#b2',S3+2.4);fx(S3);
+// S4
+bounce('#p0',S4+.05);fx(S4);
+[[1,32.5,-4],[2,33.5,3],[3,34.5,-3],[4,35.5,3],[5,36.5,-3]].forEach(([i,t,r])=>bounce('#p'+i,t,r));
+bounce('#p6',37.8);
+// S5
+bounce('#c0',S5+.05);bounce('#c1',41);bounce('#c2',42);fx(S5);
+anim('#c1 .qrb',[{transform:'scale(1)'},{transform:'scale(1.05)'},{transform:'scale(1)'}],42.5,1,'ease-in-out','forwards');
+slide('#t1',43,-900);slide('#t2',44.5,900);slide('#t3',46,-900);
+// S6
+fx(S6,.7);bounce('#e1',S6+.05);bounce('#e2',48.6);bounce('#e3',50.6);bounce('#e4',52);drop('#e5',53.5);bounce('#e6',54.5);
+anim('#e4',[{transform:'scale(1)'},{transform:'scale(1.04)'},{transform:'scale(1)'}],55,1,'ease-in-out','forwards');
+</script></body></html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Reels Scan & Daftar</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1F5C;--navy2:#061440;--blue:#1A3F9E;--gold:#F5B70A;--gold2:#FFD65A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000}
+#v{width:1080px;height:1920px;position:relative;overflow:hidden;color:#fff;font-family:"Plus Jakarta Sans",sans-serif;
+ background:radial-gradient(120% 60% at 70% 10%,var(--blue),var(--navy) 50%,var(--navy2))}
+.motif{position:absolute;inset:-280px;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cg fill='none' stroke='%23F5B70A' stroke-width='3'%3E%3Cpath d='M70 8 132 70 70 132 8 70Z'/%3E%3Cpath d='M70 38 102 70 70 102 38 70Z'/%3E%3Cpath d='M0 0 20 20M140 0 120 20M0 140 20 120M140 140 120 120'/%3E%3C/g%3E%3Ccircle cx='70' cy='70' r='8' fill='%23F5B70A'/%3E%3C/svg%3E");background-size:140px;animation:pan 15s linear both}
+@keyframes pan{to{transform:translate(140px,280px)}}
+.beam{position:absolute;top:-200px;width:260px;height:1500px;background:linear-gradient(180deg,rgba(255,214,90,.28),rgba(255,214,90,0));filter:blur(22px);transform-origin:top center}
+.b1{left:120px;animation:sw1 15s ease-in-out both} .b2{right:120px;animation:sw2 15s ease-in-out both}
+@keyframes sw1{0%{transform:rotate(25deg)}50%{transform:rotate(-8deg)}100%{transform:rotate(20deg)}}
+@keyframes sw2{0%{transform:rotate(-25deg)}50%{transform:rotate(8deg)}100%{transform:rotate(-20deg)}}
+.halo{position:absolute;left:90px;top:520px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,214,90,.4),rgba(245,183,10,.06) 55%,transparent 70%);animation:pulse 3s ease-in-out infinite alternate both}
+@keyframes pulse{from{opacity:.6;transform:scale(.92)}to{opacity:1;transform:scale(1.06)}}
+.border{position:absolute;left:0;right:0;bottom:0;height:40px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='34'%3E%3Crect width='68' height='34' fill='%23061440'/%3E%3Cpath d='M0 34 17 6 34 34 51 6 68 34' fill='none' stroke='%23F5B70A' stroke-width='4'/%3E%3Cpath d='M34 12 42 20 34 28 26 20Z' fill='%23FFD65A'/%3E%3C/svg%3E") repeat-x;border-top:5px solid var(--gold);animation:bd 15s linear both}
+@keyframes bd{to{background-position:680px 0}}
+.sc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:120px 80px 140px;text-align:center;opacity:0}
+@keyframes show{0%{opacity:0}10%{opacity:1}90%{opacity:1}100%{opacity:0}}
+@keyframes showIn{from{opacity:0}to{opacity:1}}
+.up{animation:up .7s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes up{from{opacity:0;transform:translateY(90px)}to{opacity:1;transform:none}}
+.pop{animation:pop .8s cubic-bezier(.2,.9,.3,1.3) both}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+.fl{animation:fl .7s ease-out both} .fr{animation:fr .7s ease-out both}
+@keyframes fl{from{opacity:0;transform:translateX(-500px)}to{opacity:1;transform:none}}
+@keyframes fr{from{opacity:0;transform:translateX(500px)}to{opacity:1;transform:none}}
+.big{font:400 150px/.95 Anton,sans-serif;text-transform:uppercase;text-shadow:0 10px 30px rgba(0,0,0,.4)}
+.gold{font:400 190px/1 Anton,sans-serif;text-transform:uppercase;letter-spacing:4px;background:linear-gradient(180deg,#fffbe6,#ffe27a 30%,#f5b70a 52%,#b97800 56%,#ffd65a 82%,#fff1b0);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 9px 0 #7a4e00)}
+.scr{font:400 84px/1.2 "Kaushan Script",cursive;color:var(--gold2)}
+.tag{display:inline-block;font:400 56px/1 Anton,sans-serif;letter-spacing:6px;padding:22px 44px 18px;border-radius:99px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1400}
+.tx{font-size:44px;line-height:1.4;color:#dbe4ff;font-weight:600}
+.card{width:860px;border-radius:40px;padding:44px 50px;text-align:left;border:3px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08)}
+.card h3{font:400 96px/1 Anton,sans-serif;text-transform:uppercase}
+.card p{font-size:42px;font-weight:600;margin-top:14px;color:#dbe4ff} .card p b{color:#fff;font-size:52px}
+.card.anak{background:linear-gradient(135deg,#9a1830,#5a0b19);border-color:rgba(255,190,200,.5)}
+.gel{width:860px;border-radius:40px;padding:40px;background:#FBFBF8;color:var(--navy)}
+.gel b{display:block;font:400 64px/1 Anton,sans-serif;letter-spacing:3px;color:#9A6B00;text-transform:uppercase}
+.gel span{display:block;font:400 92px/1.1 Anton,sans-serif;margin-top:10px}
+.shine{position:relative;overflow:hidden}
+.shine::after{content:"";position:absolute;top:-20%;bottom:-20%;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);animation:sh 1.2s ease-in-out both;animation-delay:inherit}
+@keyframes sh{to{left:120%}}
+.qrbig{background:#FBFBF8;border-radius:50px;padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 0 10px var(--gold)}
+.qrbig img{width:560px;height:560px;display:block}
+.url{font:400 70px/1 Anton,sans-serif;letter-spacing:2px} .url span{color:var(--gold2)}
+.kon{display:flex;flex-direction:column;gap:20px;width:760px}
+.kon div{display:flex;align-items:center;gap:22px;background:rgba(6,20,64,.75);border:3px solid rgba(245,183,10,.6);border-radius:99px;padding:16px 30px}
+.kon svg{width:66px;height:66px;flex:none}
+.kon p{font-size:40px;font-weight:800;text-align:left;line-height:1.1} .kon p small{display:block;font-size:24px;font-weight:700;color:#cfdaff;letter-spacing:.08em}
+.mini{position:absolute;top:90px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:22px}
+</style></head><body>
+<div id="v">
+<div class="motif"></div><div class="beam b1"></div><div class="beam b2"></div><div class="halo"></div>
+
+<!-- S1 logo 0-2.8 -->
+<div class="sc" style="animation:show 2.8s linear 0s both">
+ <img class="pop" src="../logo.png" alt="" style="height:760px;animation-delay:.1s;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))">
+ <p class="up" style="margin-top:30px;animation-delay:.8s"><span class="tag">SEASON 2</span></p>
+</div>
+
+<!-- S2 2.6-5.6 -->
+<div class="sc" style="animation:show 3s linear 2.6s both">
+ <p class="scr up" style="animation-delay:2.8s">Ayo bersuara!</p>
+ <h1 class="big up" style="animation-delay:3.0s;margin-top:10px">Pendaftaran</h1>
+ <p class="gold pop" style="animation-delay:3.35s">Dibuka!</p>
+ <p class="tx up" style="animation-delay:3.8s;margin-top:40px;width:860px">Ajang menyanyi lagu-lagu Dayak untuk seluruh Kalimantan Barat</p>
+</div>
+
+<!-- S3 5.4-8.6 -->
+<div class="sc" style="animation:show 3.2s linear 5.4s both;gap:44px">
+ <h2 class="big up" style="animation-delay:5.55s;font-size:120px">Dua <span style="color:var(--gold2)">kategori</span></h2>
+ <div class="card fl" style="animation-delay:5.9s"><h3>Umum</h3><p>17–35 tahun · Solo, Duo, Grup, Band</p><p><b>Rp100.000</b></p></div>
+ <div class="card anak fr" style="animation-delay:6.3s"><h3>Junior</h3><p>7–16 tahun · Solo</p><p><b>Rp50.000</b></p></div>
+</div>
+
+<!-- S4 8.4-11.4 -->
+<div class="sc" style="animation:show 3s linear 8.4s both;gap:40px">
+ <h2 class="big up" style="animation-delay:8.55s;font-size:120px">Jadwal <span style="color:var(--gold2)">daftar</span></h2>
+ <div class="gel pop shine" style="animation-delay:8.9s"><b>Gelombang 1</b><span>7–20 Des 2026</span></div>
+ <div class="gel pop shine" style="animation-delay:9.3s"><b>Gelombang 2</b><span>21 Des – 3 Jan 2027</span></div>
+</div>
+
+<!-- S5 11.2-15 -->
+<div class="sc" style="animation:showIn .4s linear 11.2s both;justify-content:flex-start;padding-top:290px;gap:32px">
+ <div class="mini up" style="animation-delay:11.3s"><img src="../logo.png" alt="" style="height:190px"><span class="tag" style="font-size:44px">SEASON 2</span></div>
+ <h2 class="big up" style="animation-delay:11.4s;font-size:130px">Scan &amp; <span style="color:var(--gold2)">daftar</span></h2>
+ <div class="qrbig pop" style="animation-delay:11.7s"><img src="../qr.png" alt="QR pendaftaran"></div>
+ <p class="url up" style="animation-delay:12.2s">daftar.<span>dayakidol</span>.com</p>
+ <div class="kon up" style="animation-delay:12.6s">
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#25D366"/><path d="M12 5.2a6.8 6.8 0 0 0-5.9 10.2l-.9 3.4 3.5-.9A6.8 6.8 0 1 0 12 5.2Z" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M9.6 8.9c.2-.4.4-.4.6-.4h.4c.1 0 .3 0 .4.3l.6 1.4c0 .2 0 .3-.1.4l-.4.5c-.1.1-.1.3 0 .4.6 1 1.4 1.7 2.4 2.1.2.1.3 0 .4-.1l.5-.6c.1-.2.3-.2.5-.1l1.3.6c.2.1.3.2.3.3 0 .4-.1 1-.6 1.3-.5.3-1.3.5-2.5 0-1.6-.6-2.9-2-3.6-3.3-.6-1.1-.5-2 .2-2.8Z" fill="#fff"/></svg><p><small>WhatsApp</small>0821-7888-898</p></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".65" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect width="24" height="24" rx="7" fill="url(#ig)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="12" r="3.1" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="16" cy="8" r="1" fill="#fff"/></svg><p><small>Instagram</small>@dayakidol</p></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#111"/><path d="M13.6 5.5v8.4a2.3 2.3 0 1 1-2.3-2.3" fill="none" stroke="#25F4EE" stroke-width="2" transform="translate(-.6 .4)"/><path d="M13.6 5.5v8.4a2.3 2.3 0 1 1-2.3-2.3" fill="none" stroke="#FE2C55" stroke-width="2" transform="translate(.6 -.2)"/><path d="M13.6 5.5v8.4a2.3 2.3 0 1 1-2.3-2.3M13.6 5.5c.3 1.8 1.6 3 3.4 3.1" fill="none" stroke="#fff" stroke-width="2"/></svg><p><small>TikTok</small>@dayakidol</p></div>
+</div>
+</div>
+<div class="border"></div>
+</div></body></html>

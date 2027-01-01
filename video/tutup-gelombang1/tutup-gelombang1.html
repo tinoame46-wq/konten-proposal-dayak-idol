@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Gelombang 1 resmi ditutup</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{background:#000}
+#v{width:1080px;height:1920px;position:relative;overflow:hidden;background:#061440;font-family:"Plus Jakarta Sans",sans-serif;color:#fff}
+.L{position:absolute;inset:0}.ab{position:absolute}.cx{left:0;right:0;text-align:center}
+.bg{background:radial-gradient(80% 50% at 50% 35%,#2a5ad8,#0a1f5c 50%,#030a24)}
+.rays{position:absolute;left:50%;top:38%;width:3400px;height:3400px;margin:-1700px 0 0 -1700px;background:repeating-conic-gradient(rgba(255,214,90,.07) 0 8deg,transparent 8deg 16deg)}
+.mot{opacity:.12;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='none' stroke='%23ffd65a' stroke-width='4'%3E%3Cpath d='M60 10L110 60L60 110L10 60Z'/%3E%3Cpath d='M60 34L86 60L60 86L34 60Z'/%3E%3C/g%3E%3C/svg%3E");background-size:120px 120px}
+.gold{background:linear-gradient(180deg,#fffbe6,#ffe27a 30%,#f5b70a 52%,#b97800 56%,#ffd65a 82%,#fff1b0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.anton{font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:2px;line-height:.98}
+.sh{filter:drop-shadow(0 6px 0 rgba(0,0,0,.5)) drop-shadow(0 14px 26px rgba(0,0,0,.55))}
+.sc{font-family:"Kaushan Script",cursive;color:#ffd65a}
+.pc{position:absolute;width:300px;border-radius:26px;background:linear-gradient(180deg,#0e2a78,#061440);border:3px solid #f5b70a;padding:10px 10px 14px;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.pc img{display:block;width:276px;height:276px;border-radius:18px;object-fit:cover}
+.pc b{display:flex;align-items:center;justify-content:center;min-height:62px;font-weight:800;font-size:28px;line-height:1.05;margin-top:10px}
+.pc span{display:block;font-weight:700;font-size:22px;color:#ffd65a}
+.pc i{position:absolute;left:-12px;top:-12px;width:66px;height:66px;border-radius:18px;background:linear-gradient(180deg,#ffe27a,#f5b70a 60%,#b97800);color:#1c1000;font:400 38px/66px Anton;font-style:normal;box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.pill{display:inline-block;font:400 44px/1 Anton;letter-spacing:3px;padding:16px 36px 12px;border-radius:99px;background:linear-gradient(180deg,#ffe27a,#f5b70a);color:#1c1400;text-transform:uppercase}
+.pill.r{background:linear-gradient(180deg,#ff5a6e,#d3304b);color:#fff}
+.qrb{display:inline-block;background:#fff;border-radius:36px;padding:24px;box-shadow:0 0 0 8px #f5b70a,0 0 90px rgba(245,183,10,.55)}
+.qrb img{display:block;width:430px;height:430px}
+.flash{background:#fff;opacity:0}
+.cf{position:absolute;width:20px;height:32px;border-radius:4px}
+.vig{background:radial-gradient(120% 80% at 50% 45%,transparent 55%,rgba(0,0,0,.7))}
+
+.mc{position:absolute;width:240px;border-radius:22px;background:linear-gradient(180deg,#0e2a78,#061440);border:3px solid #f5b70a;padding:8px 8px 10px;text-align:center;box-shadow:0 12px 26px rgba(0,0,0,.5)}
+.mc img{display:block;width:218px;height:218px;border-radius:15px;object-fit:cover}
+.mc b{display:flex;align-items:center;justify-content:center;height:58px;font-weight:800;font-size:23px;line-height:1.05;margin-top:6px}
+.mc span{display:block;font-weight:700;font-size:19px;color:#ffd65a}
+.mc i,.pc i{position:absolute;left:-10px;top:-10px;width:54px;height:54px;border-radius:15px;background:linear-gradient(180deg,#ffe27a,#f5b70a 60%,#b97800);color:#1c1000;font:400 30px/54px Anton;font-style:normal;box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.pc.jr{background:linear-gradient(180deg,#8a1428,#3d0711);border-color:#ffd65a}
+.pc b{font-size:26px}
+.stamp{display:inline-block;font:400 150px/1 Anton;letter-spacing:6px;color:#ff3b4f;border:14px solid #ff3b4f;border-radius:30px;padding:26px 44px 14px;transform:rotate(-8deg);background:rgba(40,0,8,.35);text-shadow:0 0 30px rgba(255,59,79,.5);box-shadow:0 0 60px rgba(255,59,79,.45),inset 0 0 40px rgba(255,59,79,.25)}
+.chip2{display:inline-block;font:400 60px/1 Anton;letter-spacing:2px;padding:22px 40px 16px;border-radius:26px;margin:0 12px;text-transform:uppercase}
+.rg{display:inline-block;font-weight:800;font-size:40px;padding:14px 30px;border-radius:99px;background:rgba(0,0,0,.55);border:3px solid #f5b70a;margin:10px 8px}
+.av{position:absolute;width:150px;height:150px;border-radius:50%;object-fit:cover;border:5px solid #f5b70a;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.av.j{border-color:#ff5a6e}
+.stp{display:flex;align-items:center;gap:34px;background:rgba(0,0,0,.45);border:4px solid #f5b70a;border-radius:34px;padding:26px 40px;margin:0 auto 30px;width:860px;text-align:left}
+.stp i{flex:none;width:120px;height:120px;border-radius:30px;background:linear-gradient(180deg,#ffe27a,#f5b70a);display:grid;place-items:center;font-style:normal;font-size:70px}
+.stp b{font:400 66px/1 Anton;text-transform:uppercase;letter-spacing:2px}
+.mpz img{width:120px;height:120px;border-radius:24px;background:#000;border:4px solid #f5b70a;object-fit:contain;padding:4px;margin:0 10px}
+</style></head><body>
+<div id="v">
+ <div class="L bg"></div><div class="rays" id="rays"></div><div class="L mot" id="mot"></div>
+ <div class="L" id="s1">
+  <img src="logo.png" class="ab" id="a0" style="left:50%;top:150px;height:300px;margin-left:-92px">
+  <div class="ab cx" id="a1" style="top:520px"><div class="anton sh" style="font-size:120px">Pendaftaran</div><div class="anton gold sh" style="font-size:170px">Gelombang 1</div></div>
+  <div class="ab cx" id="a2" style="top:1000px"><span class="stamp">Resmi ditutup</span></div>
+  <div class="ab cx" id="a3" style="top:1390px;font-weight:800;font-size:44px;color:#cfdaff">7 – 20 Desember 2026</div>
+ </div>
+ <div class="L" id="s2">
+  <div class="ab cx sc" id="b1" style="top:260px;font-size:140px">Terima kasih!</div>
+  <div class="ab cx anton gold sh" id="b2" style="top:450px;font-size:560px;line-height:1">22</div>
+  <div class="ab cx" id="b3" style="top:1060px"><div class="anton sh" style="font-size:100px">Pendaftar pertama</div><div style="font-weight:800;font-size:38px;color:#cfdaff;margin-top:10px">yang sudah berani melangkah</div></div>
+  <div class="ab cx" id="b4" style="top:1340px"><span class="chip2" id="b4a" style="background:linear-gradient(180deg,#ffe27a,#f5b70a);color:#1c1400">14 Umum</span><span class="chip2" id="b4b" style="background:linear-gradient(180deg,#ff5a6e,#d3304b);color:#fff">8 Junior</span></div>
+ </div>
+ <div class="L" id="s3">
+  <div class="ab cx" id="c0" style="top:120px"><div class="anton gold sh" style="font-size:96px">14 Peserta Umum</div><div style="font-weight:800;font-size:32px;color:#cfdaff;margin-top:6px">Dayak Idol Season 2 · Gelombang 1</div></div>
+  <div id="gu"></div>
+ </div>
+ <div class="L" id="s4" style="background:radial-gradient(80% 50% at 50% 35%,rgba(210,40,70,.55),rgba(80,8,24,.6) 55%,rgba(20,0,6,.75))">
+  <div class="ab cx" id="d0" style="top:150px"><div class="sc" style="font-size:80px">Bintang cilik</div><div class="anton gold sh" style="font-size:110px">8 Peserta Junior</div></div>
+  <div id="gj"></div>
+  <div class="ab cx" id="lb" style="top:1765px"><span class="pill" style="font-size:64px">Kalian luar biasa!</span></div>
+ </div>
+ <div class="L" id="s5">
+  <div id="avs"></div>
+  <div class="ab cx" id="f1" style="top:520px"><div class="sc" style="font-size:96px">Dari penjuru</div><div class="anton gold sh" style="font-size:130px">Kalimantan Barat</div></div>
+  <div class="ab cx" id="f2" style="top:920px;padding:0 50px"></div>
+ </div>
+ <div class="L" id="s6">
+  <div class="ab cx anton gold sh" id="h0" style="top:300px;font-size:120px">Saatnya bersiap!</div>
+  <div class="ab cx" style="top:560px">
+   <div class="stp" id="h1"><i>🎵</i><b>Pilih lagumu</b></div>
+   <div class="stp" id="h2"><i>🎤</i><b>Latihan</b></div>
+   <div class="stp" id="h3"><i>🎬</i><b>Video audisi terbaik</b></div>
+  </div>
+ </div>
+ <div class="L" id="s7">
+  <div class="ab cx sc" id="k1" style="top:190px;font-size:120px">Belum daftar?</div>
+  <div class="ab cx" id="k2" style="top:360px"><div class="anton sh" style="font-size:80px">Gelombang berikutnya</div><div class="anton gold sh" style="font-size:96px">sudah dibuka!</div></div>
+  <div class="ab cx" id="k3" style="top:640px"><div class="qrb"><img src="qr.png" style="width:400px;height:400px"></div></div>
+  <div class="ab cx" id="k4" style="top:1170px"><span style="display:inline-block;font:400 70px/1 Anton;letter-spacing:2px;padding:22px 40px 16px;border-radius:24px;background:rgba(0,0,0,.5);border:4px solid #f5b70a;color:#ffd65a">daftar.dayakidol.com</span></div>
+  <div class="ab cx" id="k5" style="top:1340px"><span class="pill r">Sampai 3 Januari 2027</span></div>
+ </div>
+ <div class="L" id="s8">
+  <img src="logo.png" class="ab" id="e1" style="left:50%;top:180px;height:440px;margin-left:-135px;filter:drop-shadow(0 0 50px rgba(255,200,60,.5))">
+  <div class="ab cx" id="e2" style="top:690px"><div class="sc" style="font-size:90px">Saatnya suaramu</div><div class="anton gold sh" style="font-size:190px">Bersinar!</div></div>
+  <div class="ab cx" id="e3" style="top:1130px"><div style="font:400 34px/1 Anton;letter-spacing:4px;color:#ffd65a;margin-bottom:18px">MEDIA PARTNER OFFICIAL</div><div class="mpz"><img src="mp/mp-folkkh.png"><img src="mp/mp-sekadau-update.png"><img src="mp/mp-ppdk-official.png"></div></div>
+  <div class="ab cx" id="e4" style="top:1420px;font-weight:800;font-size:40px">@dayakidol · WA 0821-7888-898</div>
+ </div>
+ <div class="L" id="conf"></div>
+ <div class="L flash" id="fl"></div><div class="L vig"></div>
+</div>
+<script>
+const T=window.TT||45,B=60/128;
+const TM=Object.assign({ST:3.4,S2:5.2,S3:8.6,S4:12.4,LB:13.9,S5:15.55,R:15.6,S6:22.4,H:[.96,2.14,3.08],S7:28.6,K:[2.0,2.4,4.6,6.6],S8:38.8,E:2.2},window.TM||{});
+const $=s=>document.querySelector(s);
+function anim(sel,kf,s,d,e='cubic-bezier(.2,.8,.2,1)',f='both'){document.querySelectorAll(sel).forEach(el=>el.animate(kf,{delay:s*1000,duration:d*1000,fill:f,easing:e}))}
+function win(sel,s,e,fi=.12,fo=.12){const k=[{opacity:0,offset:0}];if(s>0)k.push({opacity:0,offset:s/T});k.push({opacity:1,offset:Math.min((s+fi)/T,1)});if(e<T){k.push({opacity:1,offset:(e-fo)/T});k.push({opacity:0,offset:e/T});k.push({opacity:0,offset:1});}else k.push({opacity:1,offset:1});
+ document.querySelectorAll(sel).forEach(el=>el.animate(k,{duration:T*1000,fill:'both'}))}
+const slam=(sel,s)=>anim(sel,[{opacity:0,transform:'scale(2.4)',filter:'blur(10px)'},{opacity:1,transform:'scale(.96)',filter:'blur(0)',offset:.7},{opacity:1,transform:'scale(1)',filter:'blur(0)'}],s,.4);
+const pop=(sel,s,r=0)=>anim(sel,[{opacity:0,transform:`scale(.2) rotate(${r-15}deg)`},{opacity:1,transform:`scale(1.12) rotate(${r+3}deg)`,offset:.65},{opacity:1,transform:`scale(1) rotate(${r}deg)`}],s,.45,'ease-out');
+const up=(sel,s)=>anim(sel,[{opacity:0,transform:'translateY(80px)'},{opacity:1,transform:'none'}],s,.45);
+const fx=(s,o=.7)=>anim('#fl',[{opacity:0},{opacity:o,offset:.15},{opacity:0}],s,.3,'ease-out','none');
+const POS={j03:'50% 8%',j07:'50% 10%',u03:'50% 12%',u04:'50% 12%',u08:'50% 18%',u09:'50% 14%',u10:'50% 14%',u02:'50% 25%',j04:'50% 25%'};
+const U=[['Deri','Sanggau'],["Fhedro Ochto De'Kenzo",'Sintang'],['Abi Aristo','Bengkayang'],['Diah Puji Lestari','Pontianak'],['Tomi','Sintang'],['Okadi','Pontianak'],['Paulinus Roni','Sanggau'],['Fransiska Lidia','Sanggau'],['Cahyo Saputro','Sanggau'],['Abang Riswandi Ahmad','Sekadau'],['Oplenetus Pirlo','Sekadau'],['Hernika R.S','Melawi'],['Agustinus Christian','Sanggau'],['Monika Arsih','Kubu Raya']];
+const J=[['Jolly Jeanne','Pontianak'],['Aurea Laura Agnesi','Sintang'],['Gregoria Frincessa L. Pamoras','Ketapang'],['Febrianus Reza','Kapuas Hulu'],['Andini Susanti','Sintang'],['Israel Gezzania Aman','Sekadau'],['Arif Maulana','Landak'],['Adiba Utya Mayka','Sintang']];
+const id=(c,i)=>c+String(i+1).padStart(2,'0'),pos=k=>POS[k]||'50% 28%';
+$('#gu').innerHTML=U.map((p,i)=>{const r=Math.floor(i/4),c=i%4,n=r<3?4:2,x=(1080-(n*240+(n-1)*22))/2+c*262;return `<div class="mc" id="u${i}" style="left:${x}px;top:${330+r*392}px"><i>${i+1}</i><img src="foto/${id('u',i)}.jpg" style="object-position:${pos(id('u',i))}"><b>${p[0]}</b><span>${p[1]}</span></div>`}).join('');
+$('#gj').innerHTML=J.map((p,i)=>{const r=Math.floor(i/3),c=i%3,n=r<2?3:2,x=(1080-(n*300+(n-1)*35))/2+c*335;return `<div class="pc jr" id="j${i}" style="left:${x}px;top:${420+r*450}px"><i>${i+1}</i><img src="foto/${id('j',i)}.jpg" style="object-position:${pos(id('j',i))}"><b>${p[0]}</b><span>${p[1]}</span></div>`}).join('');
+// avatar ring for S5
+const all=[...U.map((_,i)=>id('u',i)),...J.map((_,i)=>id('j',i))];
+$('#avs').innerHTML=all.map((k,i)=>{const row=i<11?0:1,c=i%11,x=c*98-30+(row?49:0),y=row?1640:110;return `<img class="av${k[0]=='j'?' j':''}" id="av${i}" src="foto/${k}.jpg" style="left:${x}px;top:${y+(c%2)*90}px;object-position:${pos(k)}">`}).join('');
+const RG=['Sanggau','Sintang','Sekadau','Pontianak','Melawi','Kubu Raya','Bengkayang','Ketapang','Kapuas Hulu','Landak'];
+$('#f2').innerHTML=RG.map((r,i)=>`<span class="rg" id="r${i}">${r}</span>`).join('');
+win('#s1',0,TM.S2,.05);win('#s2',TM.S2,TM.S3);win('#s3',TM.S3,TM.S4);win('#s4',TM.S4,TM.S5);win('#s5',TM.S5,TM.S6);win('#s6',TM.S6,TM.S7);win('#s7',TM.S7,TM.S8);win('#s8',TM.S8,T);
+anim('#rays',[{transform:'rotate(0)'},{transform:'rotate(120deg)'}],0,T,'linear');
+anim('#mot',[{backgroundPosition:'0 0'},{backgroundPosition:'0 -1000px'}],0,T,'linear');
+const C=$('#conf'),cols=['#ffd65a','#fff','#ff3b4f','#4ac8ff','#f5b70a'];let sd=7;const rnd=()=>(sd=(sd*9301+49297)%233280)/233280;
+for(let i=0;i<70;i++){const d=document.createElement('div');d.className='cf';d.style.left=rnd()*1080+'px';d.style.top='-50px';d.style.background=cols[i%5];C.appendChild(d);
+ for(const st of [TM.S2+.4,TM.S5+.2,TM.S8]) d.animate([{transform:'translate(0,0) rotate(0)'},{transform:`translate(${(rnd()-.5)*300}px,2050px) rotate(${rnd()*900}deg)`}],{delay:(st+rnd()*1)*1000,duration:(2.4+rnd()*1.5)*1000,easing:'cubic-bezier(.3,.1,.6,1)',fill:'none'})}
+// S1
+pop('#a0',.2);up('#a1',.5);
+anim('#a2',[{opacity:0,transform:'scale(3) rotate(-20deg)'},{opacity:1,transform:'scale(.92) rotate(0)',offset:.7},{opacity:1,transform:'scale(1)'}],TM.ST-.25,.35,'ease-in');fx(TM.ST,.8);
+anim('#v',[{transform:'translate(0,0)'},{transform:'translate(-14px,10px)'},{transform:'translate(12px,-8px)'},{transform:'translate(-6px,4px)'},{transform:'translate(0,0)'}],TM.ST+.05,.3,'linear','none');
+up('#a3',TM.ST+.7);
+// S2
+fx(TM.S2,.5);pop('#b1',TM.S2+.05);slam('#b2',TM.S2+1.0);
+up('#b3',TM.S2+1.5);pop('#b4a',TM.S2+2.2,-3);pop('#b4b',TM.S2+2.6,3);
+// S3
+fx(TM.S3,.5);slam('#c0',TM.S3+.05);U.forEach((_,i)=>pop('#u'+i,TM.S3+.3+i*.14,(i%2?2:-2)));
+anim('#gu',[{transform:'scale(1)'},{transform:'scale(1.04)'}],TM.S3+2.3,TM.S4-TM.S3-2.3,'linear','forwards');
+// S4
+fx(TM.S4,.5);slam('#d0',TM.S4+.05);J.forEach((_,i)=>pop('#j'+i,TM.S4+.3+i*.16,(i%2?2:-2)));slam('#lb',TM.LB);
+anim('#gj',[{transform:'scale(1)'},{transform:'scale(1.04)'}],TM.S4+1.8,TM.S5-TM.S4-1.8,'linear','forwards');
+// S5
+fx(TM.S5,.6);all.forEach((_,i)=>pop('#av'+i,TM.S5+.05+i*.04));slam('#f1',TM.S5+.3);
+anim('#avs',[{transform:'translateX(0)'},{transform:'translateX(-40px)'}],TM.S5,TM.S6-TM.S5,'linear','forwards');
+RG.forEach((_,i)=>pop('#r'+i,TM.R+i*.56,(i%2?2:-2)));
+// S6
+fx(TM.S6,.5);slam('#h0',TM.S6+.05);pop('#h1',TM.S6+TM.H[0]);pop('#h2',TM.S6+TM.H[1]);pop('#h3',TM.S6+TM.H[2]);
+// S7
+fx(TM.S7,.5);pop('#k1',TM.S7+.05);up('#k2',TM.S7+TM.K[0]);pop('#k3',TM.S7+TM.K[1]);pop('#k5',TM.S7+TM.K[2]);pop('#k4',TM.S7+TM.K[3]);
+anim('#k3 .qrb',[{transform:'scale(1)'},{transform:'scale(1.05)'},{transform:'scale(1)'}],TM.S7+TM.K[1]+.6,B*4,'ease-in-out','forwards');
+// S8
+fx(TM.S8,.8);pop('#e1',TM.S8+.1);slam('#e2',TM.S8+TM.E);up('#e3',TM.S8+TM.E+.8);up('#e4',TM.S8+TM.E+1.4);
+</script></body></html>

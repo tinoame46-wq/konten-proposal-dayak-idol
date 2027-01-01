@@ -1,0 +1,241 @@
+NASKAH SUARA GOOGLE AI STUDIO · 6 VIDEO CERITA ANIMASI DAYAK IDOL
+
+Ada 8 file suara. Satu file = satu peran (bukan satu file per video), supaya lebih sedikit kerja.
+
+CARA MEMBUAT (sama seperti sebelumnya)
+1. Buka aistudio.google.com → Audio (Generate speech), mode satu pembicara (single speaker).
+2. Model: Gemini Flash TTS (yang biasa dipakai).
+3. Pilih suara sesuai keterangan tiap file. Usahakan 8 file memakai suara yang berbeda-beda,
+   terutama file 2 dan 3 (dua pemuda yang mengobrol dalam satu cerita).
+4. Tempel "Instruksi gaya" ke kolom Style instructions.
+5. Tempel semua kalimat di bawah "TEKS" ke kolom teks, persis berurutan.
+   Tiap kalimat sudah dipisah baris kosong. Tidak perlu nomor, tidak perlu nama tokoh.
+6. Run → dengarkan → download. Kalau ada kalimat yang terlewat/salah baca, ulangi saja file itu.
+7. Ganti nama file sesuai judul (misalnya VO-1-NARATOR.wav), lalu kirim ke saya.
+   Saya potong per kalimat dan pasang ke keenam video, lalu render ulang.
+
+================================================================
+FILE VO-1-NARATOR.wav
+================================================================
+Suara: suara pria dewasa yang hangat dan tenang (contoh: suara pendongeng)
+Dipakai untuk: Narator
+
+Instruksi gaya (Style instructions):
+Bacakan dalam bahasa Indonesia seperti pendongeng cerita anak-anak dan remaja: hangat, jelas, tempo sedang, sedikit dramatis. Kalimat terakhir tiap cerita (ajakan daftar) dibaca lebih ceria dan bersemangat. Beri jeda sekitar dua detik di antara setiap kalimat.
+
+TEKS (tempel mulai baris di bawah ini):
+
+Malam itu ada pesta di kampung. Dio iseng naik ke panggung dan bernyanyi.
+
+Selesai bernyanyi, Om Lukas menghampirinya.
+
+Malam itu juga, Dio merekam video audisinya. ha pe mendatar, suara jelas.
+
+Mau ceritamu dimulai juga? Gelombang dua Dayak Idol Season dua dibuka sampai tiga Januari dua ribu dua puluh tujuh. Daftar di daftar titik dayakidol titik com.
+
+Setiap pagi, kamar mandi rumah Lala berubah jadi panggung konser.
+
+Diam-diam, Ibu mendengarkan dari dapur.
+
+Ibu mendaftarkan Lala, lalu membantu merekam video audisinya di rumah.
+
+Anakmu suka bernyanyi? Daftarkan di kategori Junior, usia tujuh sampai enam belas tahun. Gelombang dua dibuka sampai tiga Januari dua ribu dua puluh tujuh di daftar titik dayakidol titik com.
+
+Setiap sore, garasi rumah Kevin jadi markas band mereka.
+
+Mereka merekam lagu Dayak andalan mereka. ha pe mendatar, suara jelas.
+
+Dari garasi kecil, mimpi mereka mulai bergerak.
+
+Punya band atau grup? Kategori Umum menerima solo, duo, grup, dan band. Daftar Gelombang dua sampai tiga Januari dua ribu dua puluh tujuh di daftar titik dayakidol titik com.
+
+Maya bermimpi berdiri di panggung. Semua mata menatapnya.
+
+Maya terbangun. Ia ingin ikut Dayak Idol, tapi rasa gugupnya besar sekali.
+
+Pagi itu, Maya bercerita kepada neneknya.
+
+Maya berlatih setiap hari, lalu merekam video audisinya dengan ha pe mendatar.
+
+Gugup itu wajar. Yang penting berani mulai. Gelombang dua Dayak Idol Season dua dibuka sampai tiga Januari dua ribu dua puluh tujuh. Daftar di daftar titik dayakidol titik com.
+
+Yogi dan Beni sama-sama suka bernyanyi, tapi cara mereka berbeda.
+
+Setiap minggu, Beni mengunggah video nyanyinya. Tidak sempurna, tapi rutin.
+
+Pelan-pelan, orang mulai mengenal suaranya. Pendukungnya bertambah.
+
+Selera orang tidak bisa ditebak. Yang berani mulai, punya kesempatan untuk bersinar.
+
+Jangan tunggu sempurna. Daftar Gelombang dua Dayak Idol Season dua sampai tiga Januari dua ribu dua puluh tujuh di daftar titik dayakidol titik com.
+
+Liburan ini, Aris pulang ke rumah panjang, ke kampung neneknya.
+
+Malam itu, Nenek menyanyikan lagu Dayak yang dulu sering terdengar di kampung.
+
+Aris belajar lirik dan maknanya, lalu merekam video audisinya.
+
+Bawa lagu Dayakmu ke panggung. Gelombang dua Dayak Idol Season dua dibuka sampai tiga Januari dua ribu dua puluh tujuh. Daftar di daftar titik dayakidol titik com.
+
+(jumlah kalimat: 26)
+
+================================================================
+FILE VO-2-PRIA-MUDA-A.wav
+================================================================
+Suara: suara pria muda yang ceria
+Dipakai untuk: Dio, Kevin, Beni, Aris
+
+Instruksi gaya (Style instructions):
+Bacakan dalam bahasa Indonesia sebagai pemuda berusia sekitar 20 tahun: ramah, ekspresif, natural seperti sedang mengobrol dengan teman. Beri jeda sekitar dua detik di antara setiap kalimat.
+
+TEKS (tempel mulai baris di bawah ini):
+
+Lagu ini untuk kampung kita!
+
+Ah, Om. Suaraku biasa saja. Banyak yang lebih bagus.
+
+Kategori Umum, usia tujuh belas sampai tiga puluh lima tahun. Aku masuk!
+
+Siapa tahu, ini awal ceritaku.
+
+Maaf, Pak Herman. Kami sedang latihan lagu Dayak.
+
+Kalau aku, bernyanyi saja dulu. Belajarnya sambil jalan!
+
+Karena aku berani mulai, dan konsisten. Ayo kita daftar Dayak Idol bareng!
+
+Nek, lagu itu indah sekali. Kenapa sekarang jarang terdengar?
+
+Kalau begitu, ajari aku, Nek. Aku mau membawanya ke Dayak Idol!
+
+Lagu ini dari kampungku. Untuk Nenek, dan untuk kita semua.
+
+(jumlah kalimat: 10)
+
+================================================================
+FILE VO-3-PRIA-MUDA-B.wav
+================================================================
+Suara: suara pria muda yang BERBEDA dari file nomor 2 (lebih berat atau lebih heboh)
+Dipakai untuk: Yogi, Roni
+
+Instruksi gaya (Style instructions):
+Bacakan dalam bahasa Indonesia sebagai pemuda berusia sekitar 20 tahun: ekspresif dan natural seperti mengobrol dengan teman. Beri jeda sekitar dua detik di antara setiap kalimat.
+
+TEKS (tempel mulai baris di bawah ini):
+
+Berarti kita daftar! Pak Herman jadi penggemar nomor satu, ya!
+
+Aku belum mau tampil. Tunggu suaraku sempurna dulu.
+
+Ben, kok kamu bisa punya banyak pendukung?
+
+Oke! Aku tidak mau menunggu sempurna lagi.
+
+(jumlah kalimat: 4)
+
+================================================================
+FILE VO-4-PEREMPUAN-MUDA.wav
+================================================================
+Suara: suara perempuan muda
+Dipakai untuk: Rina, Sinta, Maya
+
+Instruksi gaya (Style instructions):
+Bacakan dalam bahasa Indonesia sebagai perempuan muda berusia sekitar 20 tahun: ekspresif dan natural. Ikuti emosinya: ada yang semangat, ada yang gugup dan ragu. Beri jeda sekitar dua detik di antara setiap kalimat.
+
+TEKS (tempel mulai baris di bawah ini):
+
+Dio! Dayak Idol Season dua buka Gelombang dua. Lihat ini!
+
+Yang dicari bukan cuma suara bagus. Karakter dan keberanian juga penting.
+
+Serius, Pak? Kategori Umum bisa solo, duo, grup, sampai band!
+
+Aku... aku lupa liriknya!
+
+Mungkin aku memang tidak cocok jadi penyanyi.
+
+Kalau begitu, aku bernyanyi untuk Nenek!
+
+Masih gugup, tapi aku siap!
+
+(jumlah kalimat: 7)
+
+================================================================
+FILE VO-5-IBU.wav
+================================================================
+Suara: suara perempuan dewasa yang lembut
+Dipakai untuk: Ibu
+
+Instruksi gaya (Style instructions):
+Bacakan dalam bahasa Indonesia sebagai seorang ibu yang lembut, sabar, dan penuh kasih kepada anaknya. Beri jeda sekitar dua detik di antara setiap kalimat.
+
+TEKS (tempel mulai baris di bawah ini):
+
+Suara anak ini makin hari makin berani.
+
+Lala, ada Dayak Idol Junior untuk anak usia tujuh sampai enam belas tahun. Mau coba?
+
+Salah itu biasa, Nak. Yang penting berani mencoba. Ibu temani, ya.
+
+(jumlah kalimat: 3)
+
+================================================================
+FILE VO-6-ANAK-LALA.wav
+================================================================
+Suara: suara paling muda/ceria yang tersedia (anak perempuan)
+Dipakai untuk: Lala
+
+Instruksi gaya (Style instructions):
+Bacakan dalam bahasa Indonesia sebagai anak perempuan berusia sekitar 9 tahun: polos, ceria, manja. Kalimat "Tapi Lala malu" dibaca ragu-ragu. Beri jeda sekitar dua detik di antara setiap kalimat.
+
+TEKS (tempel mulai baris di bawah ini):
+
+Terima kasih, penonton! Satu lagu lagi!
+
+Tapi Lala malu, Bu. Kalau salah nada bagaimana?
+
+Nanti Lala menyanyi lagu Dayak di panggung sungguhan!
+
+(jumlah kalimat: 3)
+
+================================================================
+FILE VO-7-BAPAK-TUA.wav
+================================================================
+Suara: suara pria tua/berat
+Dipakai untuk: Om Lukas, Pak Herman
+
+Instruksi gaya (Style instructions):
+Bacakan dalam bahasa Indonesia sebagai bapak-bapak berusia sekitar 55 tahun: suara berat dan berwibawa, tapi ramah. Kalimat "Hei, anak-anak!" dibaca seperti menegur, lalu berubah jadi ramah. Beri jeda sekitar dua detik di antara setiap kalimat.
+
+TEKS (tempel mulai baris di bawah ini):
+
+Dio, suaramu khas sekali. Orang langsung ingat.
+
+Hei, anak-anak! Ramai sekali sore-sore begini!
+
+Lagu Dayak? Coba mainkan lagi. Yang tadi enak juga.
+
+Kalian tahu Dayak Idol buka Gelombang dua? Band juga boleh daftar, lho!
+
+(jumlah kalimat: 4)
+
+================================================================
+FILE VO-8-NENEK.wav
+================================================================
+Suara: suara perempuan tua yang hangat
+Dipakai untuk: Nenek
+
+Instruksi gaya (Style instructions):
+Bacakan dalam bahasa Indonesia sebagai seorang nenek yang bijak dan penuh kasih: pelan, lembut, hangat. Beri jeda sekitar dua detik di antara setiap kalimat.
+
+TEKS (tempel mulai baris di bawah ini):
+
+Gugup itu tanda kamu peduli, Cu. Penyanyi hebat pun merasakannya.
+
+Tarik napas pelan, hafalkan lagumu, lalu bernyanyilah untuk orang yang kamu sayang.
+
+Anak muda sekarang lebih sering menyanyikan lagu lain. Pelan-pelan, lagu kita bisa terlupa.
+
+Bawalah lagu kita dengan bangga, Cu.
+
+(jumlah kalimat: 4)

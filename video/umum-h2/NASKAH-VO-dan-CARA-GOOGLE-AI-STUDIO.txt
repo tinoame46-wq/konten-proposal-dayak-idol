@@ -1,0 +1,46 @@
+NASKAH VOICE OVER — Video 30 detik "9 Peserta Umum Sudah Bergabung · H-2 Gelombang 1"
+=====================================================================================
+
+TEKS YANG DIBACAKAN (salin persis, termasuk tanda bacanya):
+-------------------------------------------------------------
+Halo, Kalimantan Barat! Sembilan peserta Kategori Umum sudah resmi bergabung di Dayak Idol Season 2!
+Deri, Fhedro, Abi, Diah, Tomi, Okadi, Paulinus, Fransiska, dan Cahyo, siap bersinar!
+Kamu kapan? Ingat, Gelombang Satu ditutup tanggal dua puluh Desember. Tinggal dua hari lagi!
+Scan barcode, atau buka daftar titik dayak idol titik com.
+Ayo daftar sekarang, dan jadilah bintang berikutnya!
+
+Target durasi: 25–28 detik (sisanya untuk musik pembuka & penutup).
+
+
+ARAHAN GAYA (Style instructions) — salin ke kotak instruksi gaya:
+-----------------------------------------------------------------
+Read aloud in Indonesian as a cheerful, energetic young female TV show host announcing exciting news. Bright, smiling, upbeat tone, fast but clear pace. Emphasize the contestant names, "dua puluh Desember", and "tinggal dua hari lagi" with excitement. Finish strongly on "jadilah bintang berikutnya!"
+
+(Versi Indonesia, kalau mau:
+Bacakan dengan suara perempuan muda yang ceria dan energik seperti pembawa acara TV yang mengumumkan kabar seru. Nada tersenyum, tempo cepat tapi jelas. Tekankan nama-nama peserta, "dua puluh Desember", dan "tinggal dua hari lagi". Akhiri dengan semangat pada "jadilah bintang berikutnya!")
+
+
+CARA MEMBUAT VOICE OVER DI GOOGLE AI STUDIO
+-------------------------------------------
+(Tampilan AI Studio sering berubah; kalau nama menunya sedikit beda, cari yang berhubungan dengan "Speech" / "TTS".)
+
+1. Buka  aistudio.google.com  lalu masuk dengan akun Google.
+2. Di menu kiri pilih  "Generate media"  (atau "Playground"), lalu pilih  "Generate speech" / "Speech generation".
+   Pastikan model yang dipakai model TTS, misalnya "Gemini 2.5 Pro Preview TTS" atau "Gemini 2.5 Flash Preview TTS" (versi Pro biasanya lebih natural).
+3. Pilih mode  "Single-speaker audio"  (satu pembicara).
+4. Di bagian  "Voice"  pilih suara perempuan yang ceria. Rekomendasi (dengarkan contoh tiap suara dulu):
+     • Zephyr      — Bright (cerah)       ← rekomendasi utama
+     • Laomedeia   — Upbeat (bersemangat)
+     • Autonoe     — Bright
+     • Leda        — Youthful (muda)
+5. Tempel ARAHAN GAYA di kotak "Style instructions".
+6. Tempel TEKS YANG DIBACAKAN di kotak teks/naskah.
+7. Klik  "Run"  dan dengarkan hasilnya.
+   • Kurang semangat? Tambahkan di arahan: "even more excited, faster pace".
+   • Ada nama yang salah ucap? Klik Run lagi (setiap hasil sedikit berbeda), atau ubah ejaannya, misal "Fe-dro".
+   • Lebih dari 28 detik? Tambahkan "faster pace" di arahan.
+8. Kalau sudah suka, klik ikon  Download  (panah ke bawah) untuk menyimpan file audio (.wav).
+9. Kirim file .wav itu ke chat ini. Saya akan pasang dan sesuaikan waktu animasinya dengan voice over Bapak,
+   lalu mencampurnya dengan musik energik dan efek suara.
+
+Tips: buat 2–3 versi dengan suara berbeda, lalu kirim yang paling Bapak suka.

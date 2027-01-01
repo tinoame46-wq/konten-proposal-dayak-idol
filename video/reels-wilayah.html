@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Reels Scan & Daftar</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1F5C;--navy2:#061440;--blue:#1A3F9E;--gold:#F5B70A;--gold2:#FFD65A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000}
+#v{width:1080px;height:1920px;position:relative;overflow:hidden;color:#fff;font-family:"Plus Jakarta Sans",sans-serif;
+ background:radial-gradient(120% 60% at 70% 10%,var(--blue),var(--navy) 50%,var(--navy2))}
+.motif{position:absolute;inset:-280px;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cg fill='none' stroke='%23F5B70A' stroke-width='3'%3E%3Cpath d='M70 8 132 70 70 132 8 70Z'/%3E%3Cpath d='M70 38 102 70 70 102 38 70Z'/%3E%3Cpath d='M0 0 20 20M140 0 120 20M0 140 20 120M140 140 120 120'/%3E%3C/g%3E%3Ccircle cx='70' cy='70' r='8' fill='%23F5B70A'/%3E%3C/svg%3E");background-size:140px;animation:pan 56s linear both}
+@keyframes pan{to{transform:translate(140px,280px)}}
+.beam{position:absolute;top:-200px;width:260px;height:1500px;background:linear-gradient(180deg,rgba(255,214,90,.28),rgba(255,214,90,0));filter:blur(22px);transform-origin:top center}
+.b1{left:120px;animation:sw1 56s ease-in-out both} .b2{right:120px;animation:sw2 56s ease-in-out both}
+@keyframes sw1{0%{transform:rotate(25deg)}50%{transform:rotate(-8deg)}100%{transform:rotate(20deg)}}
+@keyframes sw2{0%{transform:rotate(-25deg)}50%{transform:rotate(8deg)}100%{transform:rotate(-20deg)}}
+.halo{position:absolute;left:90px;top:520px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,214,90,.4),rgba(245,183,10,.06) 55%,transparent 70%);animation:pulse 3s ease-in-out infinite alternate both}
+@keyframes pulse{from{opacity:.6;transform:scale(.92)}to{opacity:1;transform:scale(1.06)}}
+.border{position:absolute;left:0;right:0;bottom:0;height:40px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='34'%3E%3Crect width='68' height='34' fill='%23061440'/%3E%3Cpath d='M0 34 17 6 34 34 51 6 68 34' fill='none' stroke='%23F5B70A' stroke-width='4'/%3E%3Cpath d='M34 12 42 20 34 28 26 20Z' fill='%23FFD65A'/%3E%3C/svg%3E") repeat-x;border-top:5px solid var(--gold);animation:bd 56s linear both}
+@keyframes bd{to{background-position:680px 0}}
+.sc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:120px 80px 140px;text-align:center;opacity:0}
+@keyframes show{0%{opacity:0}10%{opacity:1}90%{opacity:1}100%{opacity:0}}
+@keyframes showIn{from{opacity:0}to{opacity:1}}
+.up{animation:up .7s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes up{from{opacity:0;transform:translateY(90px)}to{opacity:1;transform:none}}
+.pop{animation:pop .8s cubic-bezier(.2,.9,.3,1.3) both}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+.fl{animation:fl .7s ease-out both} .fr{animation:fr .7s ease-out both}
+@keyframes fl{from{opacity:0;transform:translateX(-500px)}to{opacity:1;transform:none}}
+@keyframes fr{from{opacity:0;transform:translateX(500px)}to{opacity:1;transform:none}}
+.big{font:400 150px/.95 Anton,sans-serif;text-transform:uppercase;text-shadow:0 10px 30px rgba(0,0,0,.4)}
+.gold{font:400 190px/1 Anton,sans-serif;text-transform:uppercase;letter-spacing:4px;background:linear-gradient(180deg,#fffbe6,#ffe27a 30%,#f5b70a 52%,#b97800 56%,#ffd65a 82%,#fff1b0);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 9px 0 #7a4e00)}
+.scr{font:400 84px/1.2 "Kaushan Script",cursive;color:var(--gold2)}
+.tag{display:inline-block;font:400 56px/1 Anton,sans-serif;letter-spacing:6px;padding:22px 44px 18px;border-radius:99px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1400}
+.tx{font-size:44px;line-height:1.4;color:#dbe4ff;font-weight:600}
+.card{width:860px;border-radius:40px;padding:44px 50px;text-align:left;border:3px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08)}
+.card h3{font:400 96px/1 Anton,sans-serif;text-transform:uppercase}
+.card p{font-size:42px;font-weight:600;margin-top:14px;color:#dbe4ff} .card p b{color:#fff;font-size:52px}
+.card.anak{background:linear-gradient(135deg,#9a1830,#5a0b19);border-color:rgba(255,190,200,.5)}
+.gel{width:860px;border-radius:40px;padding:40px;background:#FBFBF8;color:var(--navy)}
+.gel b{display:block;font:400 64px/1 Anton,sans-serif;letter-spacing:3px;color:#9A6B00;text-transform:uppercase}
+.gel span{display:block;font:400 92px/1.1 Anton,sans-serif;margin-top:10px}
+.shine{position:relative;overflow:hidden}
+.shine::after{content:"";position:absolute;top:-20%;bottom:-20%;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);animation:sh 1.2s ease-in-out both;animation-delay:inherit}
+@keyframes sh{to{left:120%}}
+.qrbig{background:#FBFBF8;border-radius:50px;padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 0 10px var(--gold)}
+.qrbig img{width:560px;height:560px;display:block}
+.url{font:400 70px/1 Anton,sans-serif;letter-spacing:2px} .url span{color:var(--gold2)}
+.kon{display:flex;flex-direction:column;gap:20px;width:760px}
+.kon div{display:flex;align-items:center;gap:22px;background:rgba(6,20,64,.75);border:3px solid rgba(245,183,10,.6);border-radius:99px;padding:16px 30px}
+.kon svg{width:66px;height:66px;flex:none}
+.kon p{font-size:40px;font-weight:800;text-align:left;line-height:1.1} .kon p small{display:block;font-size:24px;font-weight:700;color:#cfdaff;letter-spacing:.08em}
+.mini{position:absolute;top:90px;left:0;right:0;justify-content:center;display:flex;align-items:center;gap:22px}
+
+.rays{position:absolute;left:50%;top:880px;width:2000px;height:2000px;margin:-1000px 0 0 -1000px;background:repeating-conic-gradient(from 0deg,rgba(255,214,90,.14) 0 6deg,transparent 6deg 18deg);border-radius:50%;-webkit-mask:radial-gradient(circle,#000 20%,transparent 62%);mask:radial-gradient(circle,#000 20%,transparent 62%);animation:spin 56s linear both}
+@keyframes spin{to{transform:rotate(60deg)}}
+@property --n{syntax:"<integer>";inherits:false;initial-value:0}
+.mega{font:400 250px/.9 Anton,sans-serif;letter-spacing:2px;background:linear-gradient(180deg,#fffbe6,#ffe27a 30%,#f5b70a 52%,#b97800 56%,#ffd65a 82%,#fff1b0);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 12px 0 #7a4e00) drop-shadow(0 20px 34px rgba(0,0,0,.45));white-space:nowrap}
+.mega small{font-size:116px}
+.cnt{counter-reset:n var(--n);animation:cnt 1s cubic-bezier(.2,.7,.3,1) both}
+.cnt::before{content:counter(n)}
+@keyframes cnt{from{--n:0}to{--n:20}}
+.trophy svg{width:100%;height:100%}
+.pill{display:inline-block;font-size:58px;font-weight:800;padding:18px 50px;border-radius:99px;border:4px solid rgba(255,214,90,.7);background:rgba(6,20,64,.6)}
+.bonus{width:900px;border-radius:44px;padding:50px 50px 56px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1400;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.bonus b{display:block;font:400 120px/1 Anton,sans-serif;letter-spacing:4px}
+.bonus p{font-size:56px;font-weight:800;line-height:1.25;margin-top:20px}
+.ic{display:flex;gap:40px;justify-content:center}
+.ic span{width:190px;height:190px;border-radius:50%;display:grid;place-items:center;background:rgba(6,20,64,.7);border:5px solid var(--gold);font-size:100px}
+.note{position:absolute;left:70px;right:70px;bottom:62px;font-size:27px;font-weight:600;color:#cfdaff;line-height:1.35}
+
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.chips{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;width:920px}
+.chips span{font-size:44px;font-weight:800;padding:14px 34px;border-radius:99px;background:rgba(6,20,64,.7);border:3px solid rgba(255,214,90,.7)}
+.city{font:400 210px/.95 Anton,sans-serif;text-transform:uppercase;letter-spacing:4px;background:linear-gradient(180deg,#fffbe6,#ffe27a 30%,#f5b70a 52%,#b97800 56%,#ffd65a 82%,#fff1b0);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 9px 0 #7a4e00)}
+.steps{display:flex;flex-direction:column;gap:20px;width:820px}
+.steps div{display:flex;align-items:center;gap:28px;padding:22px 34px;border-radius:30px;background:rgba(6,20,64,.7);border:3px solid rgba(255,255,255,.2);font-size:50px;font-weight:800;text-align:left}
+.steps i{font:400 60px/1 Anton;color:#061440;background:linear-gradient(180deg,var(--gold2),var(--gold));width:92px;height:92px;border-radius:50%;display:grid;place-items:center;font-style:normal;flex:none}
+.steps div.gf{background:linear-gradient(135deg,#9A6B00,#F5B70A);color:#1c1400;border-color:#FFD65A}
+.flash{position:absolute;inset:0;background:#fff8dc;opacity:0;pointer-events:none;animation:flash .9s ease-out 43.4s both}
+@keyframes flash{0%{opacity:0}8%{opacity:.85}100%{opacity:0}}
+.dim{position:absolute;inset:0;background:#02081f;opacity:0;animation:dim 1.8s ease-in-out 40.1s both}
+@keyframes dim{0%{opacity:0}25%{opacity:.85}80%{opacity:.85}100%{opacity:0}}
+.form{width:880px;border-radius:36px;background:#FBFBF8;color:#0A1F5C;padding:34px 40px;text-align:left;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.form small{display:block;font-size:28px;font-weight:700;color:#5a6785}
+.form .sel{margin-top:12px;border:3px solid #0A1F5C;border-radius:18px;padding:18px 24px;font-size:42px;font-weight:800;display:flex;justify-content:space-between}
+.arrow{font:400 90px/1 Anton;color:var(--gold2)}
+</style></head><body>
+<div id="v">
+<div class="motif"></div><div class="rays"></div><div class="beam b1"></div><div class="beam b2"></div><div class="halo"></div>
+<div class="sc" style="animation:show 3.6s linear 0s both">
+ <img class="pop" src="../logo.png" alt="" style="height:720px;animation-delay:.1s;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))">
+ <p class="up" style="margin-top:30px;animation-delay:.8s"><span class="tag">SEASON 2</span></p>
+ <p class="scr up" style="animation-delay:1.4s;margin-top:30px">Kamu audisi di mana?</p>
+</div>
+<div class="sc" style="animation:show 4.6s linear 3.4s both;gap:20px">
+ <p class="scr up" style="animation-delay:3.55s">Audisi keliling</p>
+ <h1 class="big up" style="animation-delay:3.7s;font-size:140px">Kalimantan <span style="color:var(--gold2)">Barat</span></h1>
+ <div class="up" style="animation-delay:3.9s"><svg viewBox="-40 -40 1080 1060" style="width:820px;height:805px;overflow:visible" aria-hidden="true"><ellipse cx="690" cy="330" rx="290" ry="200" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="150" cy="200" rx="140" ry="170" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="190" cy="465" rx="110" ry="90" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="330" cy="800" rx="190" ry="170" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><path d="M159 429 Q300 380 435 389 T630 403 Q380 180 83 182 Q60 330 159 429 Q270 650 300 903" fill="none" stroke="#FFD65A" stroke-width="10" stroke-linecap="round" pathLength="1" style="stroke-dasharray:1;animation:draw 2.2s ease-in-out 5.2s both;filter:drop-shadow(0 0 10px rgba(255,214,90,.8))"/><g class="pop" style="animation-delay:4.2s;transform-origin:159px 429px;transform-box:view-box"><circle cx="159" cy="429" r="26" fill="#FFD65A" stroke="#061440" stroke-width="6"/><text x="193" y="443" text-anchor="start" font-family="Anton" font-size="58" fill="#fff" letter-spacing="2">PONTIANAK</text></g><g class="pop" style="animation-delay:4.5s;transform-origin:83px 182px;transform-box:view-box"><circle cx="83" cy="182" r="26" fill="#FFD65A" stroke="#061440" stroke-width="6"/><text x="153" y="138" text-anchor="middle" font-family="Anton" font-size="58" fill="#fff" letter-spacing="2">SINGKAWANG</text></g><g class="pop" style="animation-delay:4.8s;transform-origin:630px 403px;transform-box:view-box"><circle cx="630" cy="403" r="26" fill="#FFD65A" stroke="#061440" stroke-width="6"/><text x="664" y="417" text-anchor="start" font-family="Anton" font-size="58" fill="#fff" letter-spacing="2">SINTANG</text></g><g class="pop" style="animation-delay:5.1s;transform-origin:300px 903px;transform-box:view-box"><circle cx="300" cy="903" r="26" fill="#FFD65A" stroke="#061440" stroke-width="6"/><text x="334" y="917" text-anchor="start" font-family="Anton" font-size="58" fill="#fff" letter-spacing="2">KETAPANG</text></g></svg></div>
+ <p class="tx up" style="animation-delay:4.4s;font-size:48px"><b style="color:#fff">4 wilayah</b> · <b style="color:#fff">13 kabupaten/kota</b></p>
+</div>
+<div class="sc" style="animation:show 5.6s linear 7.8s both;gap:18px">
+ <p class="up" style="animation-delay:7.95s"><span class="tag">WILAYAH 1</span></p>
+ <h2 class="big up" style="animation-delay:8.10s;font-size:110px;margin-top:10px">Audisi</h2>
+ <p class="city pop shine" style="animation-delay:8.30s">Sintang</p>
+ <div class="up" style="animation-delay:8.60s"><svg viewBox="-40 -40 1080 1060" style="width:700px;height:687px;overflow:visible" aria-hidden="true"><ellipse cx="690" cy="330" rx="290" ry="200" fill="rgba(255,214,90,.35)" stroke="#FFD65A" stroke-width="6" stroke-dasharray="0"/><ellipse cx="150" cy="200" rx="140" ry="170" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="190" cy="465" rx="110" ry="90" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="330" cy="800" rx="190" ry="170" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><g class="pop" style="animation-delay:8.6s;transform-origin:159px 429px;transform-box:view-box"><circle cx="159" cy="429" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="193" y="443" text-anchor="start" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">PONTIANAK</text></g><g class="pop" style="animation-delay:8.6s;transform-origin:83px 182px;transform-box:view-box"><circle cx="83" cy="182" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="153" y="138" text-anchor="middle" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">SINGKAWANG</text></g><g class="pop" style="animation-delay:8.6s;transform-origin:630px 403px;transform-box:view-box"><circle cx="630" cy="403" r="26" fill="#FFD65A" stroke="#061440" stroke-width="6"/><text x="664" y="417" text-anchor="start" font-family="Anton" font-size="58" fill="#fff" letter-spacing="2">SINTANG</text></g><g class="pop" style="animation-delay:8.6s;transform-origin:300px 903px;transform-box:view-box"><circle cx="300" cy="903" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="334" y="917" text-anchor="start" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">KETAPANG</text></g></svg></div>
+ <div class="chips"><span class="pop" style="animation-delay:9.30s">Kapuas Hulu</span><span class="pop" style="animation-delay:9.48s">Sintang</span><span class="pop" style="animation-delay:9.66s">Melawi</span><span class="pop" style="animation-delay:9.84s">Sekadau</span><span class="pop" style="animation-delay:10.02s">Sanggau</span></div>
+ <p class="tx up" style="animation-delay:10.40s;color:var(--gold2);font-weight:800;margin-top:10px;width:880px">Tag teman sedaerahmu yang suaranya wajib ikut!</p>
+</div>
+<div class="sc" style="animation:show 5.6s linear 13.2s both;gap:18px">
+ <p class="up" style="animation-delay:13.35s"><span class="tag">WILAYAH 2</span></p>
+ <h2 class="big up" style="animation-delay:13.50s;font-size:110px;margin-top:10px">Audisi</h2>
+ <p class="city pop shine" style="animation-delay:13.70s">Singkawang</p>
+ <div class="up" style="animation-delay:14.00s"><svg viewBox="-40 -40 1080 1060" style="width:700px;height:687px;overflow:visible" aria-hidden="true"><ellipse cx="690" cy="330" rx="290" ry="200" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="150" cy="200" rx="140" ry="170" fill="rgba(255,214,90,.35)" stroke="#FFD65A" stroke-width="6" stroke-dasharray="0"/><ellipse cx="190" cy="465" rx="110" ry="90" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="330" cy="800" rx="190" ry="170" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><g class="pop" style="animation-delay:14.0s;transform-origin:159px 429px;transform-box:view-box"><circle cx="159" cy="429" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="193" y="443" text-anchor="start" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">PONTIANAK</text></g><g class="pop" style="animation-delay:14.0s;transform-origin:83px 182px;transform-box:view-box"><circle cx="83" cy="182" r="26" fill="#FFD65A" stroke="#061440" stroke-width="6"/><text x="153" y="138" text-anchor="middle" font-family="Anton" font-size="58" fill="#fff" letter-spacing="2">SINGKAWANG</text></g><g class="pop" style="animation-delay:14.0s;transform-origin:630px 403px;transform-box:view-box"><circle cx="630" cy="403" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="664" y="417" text-anchor="start" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">SINTANG</text></g><g class="pop" style="animation-delay:14.0s;transform-origin:300px 903px;transform-box:view-box"><circle cx="300" cy="903" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="334" y="917" text-anchor="start" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">KETAPANG</text></g></svg></div>
+ <div class="chips"><span class="pop" style="animation-delay:14.70s">Landak</span><span class="pop" style="animation-delay:14.88s">Bengkayang</span><span class="pop" style="animation-delay:15.06s">Mempawah</span><span class="pop" style="animation-delay:15.24s">Singkawang</span><span class="pop" style="animation-delay:15.42s">Sambas</span></div>
+ <p class="tx up" style="animation-delay:15.80s;color:var(--gold2);font-weight:800;margin-top:10px;width:880px">Tag teman sedaerahmu yang suaranya wajib ikut!</p>
+</div>
+<div class="sc" style="animation:show 5.6s linear 18.6s both;gap:18px">
+ <p class="up" style="animation-delay:18.75s"><span class="tag">WILAYAH 3</span></p>
+ <h2 class="big up" style="animation-delay:18.90s;font-size:110px;margin-top:10px">Audisi</h2>
+ <p class="city pop shine" style="animation-delay:19.10s">Pontianak</p>
+ <div class="up" style="animation-delay:19.40s"><svg viewBox="-40 -40 1080 1060" style="width:700px;height:687px;overflow:visible" aria-hidden="true"><ellipse cx="690" cy="330" rx="290" ry="200" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="150" cy="200" rx="140" ry="170" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="190" cy="465" rx="110" ry="90" fill="rgba(255,214,90,.35)" stroke="#FFD65A" stroke-width="6" stroke-dasharray="0"/><ellipse cx="330" cy="800" rx="190" ry="170" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><g class="pop" style="animation-delay:19.400000000000002s;transform-origin:159px 429px;transform-box:view-box"><circle cx="159" cy="429" r="26" fill="#FFD65A" stroke="#061440" stroke-width="6"/><text x="193" y="443" text-anchor="start" font-family="Anton" font-size="58" fill="#fff" letter-spacing="2">PONTIANAK</text></g><g class="pop" style="animation-delay:19.400000000000002s;transform-origin:83px 182px;transform-box:view-box"><circle cx="83" cy="182" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="153" y="138" text-anchor="middle" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">SINGKAWANG</text></g><g class="pop" style="animation-delay:19.400000000000002s;transform-origin:630px 403px;transform-box:view-box"><circle cx="630" cy="403" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="664" y="417" text-anchor="start" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">SINTANG</text></g><g class="pop" style="animation-delay:19.400000000000002s;transform-origin:300px 903px;transform-box:view-box"><circle cx="300" cy="903" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="334" y="917" text-anchor="start" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">KETAPANG</text></g></svg></div>
+ <div class="chips"><span class="pop" style="animation-delay:20.10s">Pontianak</span><span class="pop" style="animation-delay:20.28s">Kubu Raya</span></div>
+ <p class="tx up" style="animation-delay:21.20s;color:var(--gold2);font-weight:800;margin-top:10px;width:880px">Kota panggung Spekta, Showcase &amp; Grand Final!</p>
+</div>
+<div class="sc" style="animation:show 5.6s linear 24.000000000000004s both;gap:18px">
+ <p class="up" style="animation-delay:24.15s"><span class="tag">WILAYAH 4</span></p>
+ <h2 class="big up" style="animation-delay:24.30s;font-size:110px;margin-top:10px">Audisi</h2>
+ <p class="city pop shine" style="animation-delay:24.50s">Ketapang</p>
+ <div class="up" style="animation-delay:24.80s"><svg viewBox="-40 -40 1080 1060" style="width:700px;height:687px;overflow:visible" aria-hidden="true"><ellipse cx="690" cy="330" rx="290" ry="200" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="150" cy="200" rx="140" ry="170" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="190" cy="465" rx="110" ry="90" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.25)" stroke-width="3" stroke-dasharray="14 12"/><ellipse cx="330" cy="800" rx="190" ry="170" fill="rgba(255,214,90,.35)" stroke="#FFD65A" stroke-width="6" stroke-dasharray="0"/><g class="pop" style="animation-delay:24.800000000000004s;transform-origin:159px 429px;transform-box:view-box"><circle cx="159" cy="429" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="193" y="443" text-anchor="start" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">PONTIANAK</text></g><g class="pop" style="animation-delay:24.800000000000004s;transform-origin:83px 182px;transform-box:view-box"><circle cx="83" cy="182" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="153" y="138" text-anchor="middle" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">SINGKAWANG</text></g><g class="pop" style="animation-delay:24.800000000000004s;transform-origin:630px 403px;transform-box:view-box"><circle cx="630" cy="403" r="16" fill="rgba(255,255,255,.5)" stroke="#061440" stroke-width="6"/><text x="664" y="417" text-anchor="start" font-family="Anton" font-size="40" fill="rgba(255,255,255,.55)" letter-spacing="2">SINTANG</text></g><g class="pop" style="animation-delay:24.800000000000004s;transform-origin:300px 903px;transform-box:view-box"><circle cx="300" cy="903" r="26" fill="#FFD65A" stroke="#061440" stroke-width="6"/><text x="334" y="917" text-anchor="start" font-family="Anton" font-size="58" fill="#fff" letter-spacing="2">KETAPANG</text></g></svg></div>
+ <div class="chips"><span class="pop" style="animation-delay:25.50s">Ketapang</span><span class="pop" style="animation-delay:25.68s">Kayong Utara</span></div>
+ <p class="tx up" style="animation-delay:26.60s;color:var(--gold2);font-weight:800;margin-top:10px;width:880px">Tag teman sedaerahmu yang suaranya wajib ikut!</p>
+</div>
+<div class="sc" style="animation:show 5.6s linear 29.4s both;gap:30px">
+ <h2 class="big up" style="animation-delay:29.55s;font-size:112px">Daftar dari <span style="color:var(--gold2)">rumah</span></h2>
+ <div class="form pop" style="animation-delay:29.9s"><small>Kabupaten/kota asal</small><div class="sel"><span>Sanggau</span><span>▾</span></div></div>
+ <p class="arrow up" style="animation-delay:30.5s">↓</p>
+ <p class="tx up" style="animation-delay:30.7s;width:880px">Otomatis masuk <b style="color:#fff">wilayah audisimu</b></p>
+ <div style="display:flex;gap:28px;margin-top:10px">
+  <div class="card fl" style="animation-delay:31.4s;width:420px;padding:34px;text-align:center"><h3>Umum</h3><p>17–35 th · solo/duo/<br>grup/band</p><p><b>Rp100.000</b></p></div>
+  <div class="card anak fr" style="animation-delay:31.7s;width:420px;padding:34px;text-align:center"><h3>Junior</h3><p>7–16 th<br>solo</p><p><b>Rp50.000</b></p></div>
+ </div>
+</div>
+<div class="sc" style="animation:show 5.6s linear 34.8s both;gap:34px">
+ <h2 class="big up" style="animation-delay:34.95s;font-size:112px">Jalan menuju<br><span style="color:var(--gold2)">Grand Final</span></h2>
+ <div class="steps">
+  <div class="fl" style="animation-delay:35.5s"><i>1</i>Seleksi video online</div>
+  <div class="fl" style="animation-delay:35.8s"><i>2</i>Audisi di depan juri</div>
+  <div class="fl" style="animation-delay:36.1s"><i>3</i>Spekta</div>
+  <div class="fl" style="animation-delay:36.4s"><i>4</i>Showcase</div>
+  <div class="gf pop shine" style="animation-delay:36.8s"><i style="background:#061440;color:#FFD65A">5</i>Grand Final</div>
+ </div>
+</div>
+<div class="dim"></div>
+<div class="sc" style="animation:show 1.7s linear 40.2s both">
+ <p class="scr pop" style="animation-delay:40.35s;font-size:96px">Dan yang paling<br>ditunggu...</p>
+</div>
+<div class="sc" style="animation:show 6.0s linear 41.6s both;gap:10px">
+ <div class="trophy pop" style="width:260px;height:303px;animation-delay:41.75s"><svg viewBox="0 0 120 140" aria-hidden="true"><defs><linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#b97800"/><stop offset=".45" stop-color="#ffe27a"/><stop offset=".6" stop-color="#f5b70a"/><stop offset="1" stop-color="#8a5a00"/></linearGradient></defs>
+<path d="M28 10h64v26c0 22-14 38-32 40-18-2-32-18-32-40Z" fill="url(#tg)"/><path d="M28 18H12c0 18 8 28 20 30M92 18h16c0 18-8 28-20 30" fill="none" stroke="url(#tg)" stroke-width="7"/>
+<rect x="53" y="74" width="14" height="22" fill="url(#tg)"/><path d="M36 96h48l6 18H30Z" fill="url(#tg)"/><rect x="24" y="114" width="72" height="16" rx="3" fill="#7a4e00"/><path d="M60 24l5 10 11 1-8 8 2 11-10-5-10 5 2-11-8-8 11-1Z" fill="#fff8d6" opacity=".9"/></svg></div>
+ <p class="scr up" style="animation-delay:41.9s">Rebut hadiahnya!</p>
+ <h1 class="big up" style="animation-delay:42.05s;font-size:140px">Total hadiah</h1>
+ <p class="mega pop" style="animation-delay:42.2s;margin-top:16px"><small>Rp</small><span class="cnt" style="animation-delay:42.2s;animation-duration:1.2s"></span> JUTA<small>*</small></p>
+ <p class="tx up" style="animation-delay:44.0s;font-size:46px;margin-top:24px">untuk para juara <b style="color:#fff">Umum &amp; Junior</b></p>
+ <div class="bonus pop shine" style="animation-delay:45.0s;margin-top:30px;width:880px;padding:34px 40px"><b style="font-size:84px">+ BONUS JUARA</b><p style="font-size:46px;margin-top:10px">Produksi single lagu Dayak<br>+ video klip</p></div>
+</div>
+<div class="flash"></div>
+<div class="sc" style="animation:showIn .4s linear 47.4s both;justify-content:flex-start;padding-top:280px;gap:26px">
+ <div class="mini up" style="animation-delay:47.5s"><img src="../logo.png" alt="" style="height:160px"><span class="tag" style="font-size:38px;padding:18px 32px 14px;white-space:nowrap">HADIAH Rp20 JUTA*</span></div>
+ <h2 class="big up" style="animation-delay:47.6s;font-size:124px">Scan &amp; <span style="color:var(--gold2)">daftar</span></h2>
+ <div class="qrbig pop" style="animation-delay:47.9s"><img src="../qr.png" alt="QR pendaftaran" style="width:480px;height:480px"></div>
+ <p class="url up" style="animation-delay:48.3s">daftar.<span>dayakidol</span>.com</p>
+ <p class="tx up" style="animation-delay:48.6s;font-size:38px;line-height:1.35">Gelombang 1: <b style="color:#fff">7–20 Des 2026</b><br>Gelombang 2: <b style="color:#fff">21 Des 2026 – 3 Jan 2027</b></p>
+ <div class="kon up" style="animation-delay:49.0s">
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#25D366"/><path d="M12 5.2a6.8 6.8 0 0 0-5.9 10.2l-.9 3.4 3.5-.9A6.8 6.8 0 1 0 12 5.2Z" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M9.6 8.9c.2-.4.4-.4.6-.4h.4c.1 0 .3 0 .4.3l.6 1.4c0 .2 0 .3-.1.4l-.4.5c-.1.1-.1.3 0 .4.6 1 1.4 1.7 2.4 2.1.2.1.3 0 .4-.1l.5-.6c.1-.2.3-.2.5-.1l1.3.6c.2.1.3.2.3.3 0 .4-.1 1-.6 1.3-.5.3-1.3.5-2.5 0-1.6-.6-2.9-2-3.6-3.3-.6-1.1-.5-2 .2-2.8Z" fill="#fff"/></svg><p><small>WhatsApp</small>0821-7888-898</p></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".65" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect width="24" height="24" rx="7" fill="url(#ig)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="12" r="3.1" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="16" cy="8" r="1" fill="#fff"/></svg><p><small>Instagram</small>@dayakidol</p></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#111"/><path d="M13.6 5.5v8.4a2.3 2.3 0 1 1-2.3-2.3" fill="none" stroke="#25F4EE" stroke-width="2" transform="translate(-.6 .4)"/><path d="M13.6 5.5v8.4a2.3 2.3 0 1 1-2.3-2.3" fill="none" stroke="#FE2C55" stroke-width="2" transform="translate(.6 -.2)"/><path d="M13.6 5.5v8.4a2.3 2.3 0 1 1-2.3-2.3M13.6 5.5c.3 1.8 1.6 3 3.4 3.1" fill="none" stroke="#fff" stroke-width="2"/></svg><p><small>TikTok</small>@dayakidol</p></div>
+</div>
+
+ <p class="note up" style="animation-delay:49.4s">*Total nilai hadiah seluruh juara kategori Umum &amp; Junior (piala, plakat, piagam, dll.), bukan seluruhnya uang tunai.</p>
+</div>
+<div class="border"></div>
+</div></body></html>

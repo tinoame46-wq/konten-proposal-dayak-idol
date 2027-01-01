@@ -1,0 +1,228 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Daftar Sekarang - Lagu Audisi Dayak Idol S2</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000}
+#v{width:1080px;height:1920px;position:relative;overflow:hidden;background:#050b24;font-family:"Plus Jakarta Sans",sans-serif;color:#fff}
+.L{position:absolute;inset:0}
+.gold{background:linear-gradient(180deg,#fffbe6,#ffe27a 30%,#f5b70a 52%,#b97800 56%,#ffd65a 82%,#fff1b0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.anton{font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:2px;line-height:.98}
+.cx{left:0;right:0;text-align:center}
+.sc{font-family:"Kaushan Script",cursive;color:#ffd65a}
+.sh{filter:drop-shadow(0 6px 0 rgba(0,0,0,.5)) drop-shadow(0 16px 28px rgba(0,0,0,.6))}
+/* backgrounds */
+.bgN{background:radial-gradient(80% 50% at 50% 30%,#1a3d9e,#0a1f5c 50%,#040b26)}
+.bgR{background:radial-gradient(80% 50% at 50% 30%,#c42443,#6e0d20 50%,#25040a)}
+.bgA{background:radial-gradient(70% 45% at 50% 40%,#7a0718,#2a0309 55%,#050102)}
+.mot{opacity:.13;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='none' stroke='%23ffd65a' stroke-width='4'%3E%3Cpath d='M60 10L110 60L60 110L10 60Z'/%3E%3Cpath d='M60 34L86 60L60 86L34 60Z'/%3E%3Cpath d='M0 0l16 16M120 0l-16 16M0 120l16-16M120 120l-16-16'/%3E%3C/g%3E%3Ccircle cx='60' cy='60' r='6' fill='%23ffd65a'/%3E%3C/svg%3E");background-size:120px 120px}
+.beam{position:absolute;top:-300px;width:300px;height:2600px;transform-origin:50% 0;background:linear-gradient(180deg,rgba(255,226,140,.45),rgba(255,210,90,.08) 60%,transparent);filter:blur(8px);mix-blend-mode:screen}
+.dust{background-image:radial-gradient(3px 3px at 20% 30%,rgba(255,230,160,.9),transparent),radial-gradient(2px 2px at 70% 20%,rgba(255,230,160,.8),transparent),radial-gradient(3px 3px at 40% 60%,rgba(255,230,160,.6),transparent),radial-gradient(2px 2px at 85% 70%,rgba(255,230,160,.8),transparent),radial-gradient(2px 2px at 10% 80%,rgba(255,230,160,.7),transparent);background-size:420px 520px}
+.vig{background:radial-gradient(120% 80% at 50% 45%,transparent 50%,rgba(0,0,0,.75))}
+.flash{background:#fff;opacity:0}
+.alarm{background:radial-gradient(60% 40% at 50% 50%,transparent 40%,rgba(255,20,50,.55));opacity:0}
+.grain{opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ab{position:absolute}
+/* persistent top tag */
+.tag{position:absolute;top:150px;left:0;right:0;text-align:center;font:800 26px/1 "Plus Jakarta Sans";letter-spacing:8px;color:#ffd65a}
+.tag i{display:inline-block;width:14px;height:14px;border-radius:50%;background:#ff3b4f;margin-right:12px;box-shadow:0 0 12px #ff3b4f}
+.pill{display:inline-block;font:400 40px/1 Anton,sans-serif;letter-spacing:3px;padding:16px 34px 12px;border-radius:99px;background:linear-gradient(180deg,#ffe27a,#f5b70a);color:#1c1400;text-transform:uppercase}
+.pill.r{background:linear-gradient(180deg,#ff5a6e,#d3304b);color:#fff}
+/* reason cards */
+.rc{position:absolute;left:70px;right:70px;height:250px;border-radius:30px;padding:34px 40px 30px 230px;background:linear-gradient(90deg,rgba(4,12,40,.92),rgba(18,48,130,.85));border:3px solid rgba(245,183,10,.7);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.rc .ic{position:absolute;left:36px;top:36px;width:170px;height:170px;border-radius:34px;background:linear-gradient(180deg,#ffe27a,#f5b70a 60%,#b97800);display:grid;place-items:center}
+.rc .ic svg{width:100px;height:100px}
+.rc .num{position:absolute;right:30px;top:20px;font:400 90px/1 Anton;color:rgba(255,214,90,.22)}
+.rc b{display:block;font:400 56px/1.02 Anton,sans-serif;text-transform:uppercase;color:#ffd65a;letter-spacing:1px}
+.rc span{display:block;margin-top:10px;font-weight:700;font-size:32px;line-height:1.25;color:#e6ecff}
+/* song list */
+.lst{position:absolute;left:56px;right:56px;top:560px;height:900px;border-radius:34px;padding:34px 34px;background:rgba(3,10,36,.82);border:3px solid rgba(245,183,10,.6);box-shadow:0 20px 50px rgba(0,0,0,.55);display:grid;grid-template-columns:1fr 1fr;column-gap:22px;align-content:start}
+.lst.j{background:rgba(40,3,10,.82);border-color:rgba(255,150,170,.7)}
+.lst div{font-weight:800;font-size:31px;line-height:1.1;padding:8px 0 8px 58px;position:relative;border-bottom:2px dashed rgba(160,185,255,.25);min-height:65px;display:flex;align-items:center}
+.lst.j div{border-bottom-color:rgba(255,170,185,.25)}
+.lst div i{position:absolute;left:0;font-style:normal;font:400 34px/1 Anton;color:#ffd65a;width:48px;text-align:right}
+.lst.j div i{color:#ffb3c0}
+.hd{position:absolute;left:0;right:0;top:250px;text-align:center}
+/* lirik / yt cards */
+.bc{position:absolute;left:70px;right:70px;border-radius:34px;padding:40px 44px;box-shadow:0 20px 50px rgba(0,0,0,.55)}
+.web{background:#0c1640;border:3px solid #3d5bd1}
+.web .bar{display:flex;align-items:center;gap:12px;background:#1d2b66;border-radius:20px;padding:16px 22px;font-weight:800;font-size:30px;color:#cfdaff}
+.web .bar i{width:18px;height:18px;border-radius:50%;background:#ff5f57;display:inline-block;box-shadow:28px 0 0 #febc2e,56px 0 0 #28c840;margin-right:70px}
+.yt{background:#fff;color:#111;display:flex;align-items:center;gap:36px}
+.yt .play{flex:none;width:200px;height:140px;border-radius:40px;background:#ff0000;display:grid;place-items:center}
+.dl{display:flex;align-items:center;gap:16px;font-weight:800;font-size:36px;padding:16px 0;border-bottom:2px dashed rgba(160,185,255,.35)}
+.dl svg{width:40px;height:40px;flex:none}
+/* steps */
+.st{display:flex;align-items:center;gap:26px;margin:0 70px 22px;padding:22px 30px;border-radius:26px;background:rgba(3,10,36,.85);border:2px solid rgba(245,183,10,.5)}
+.st i{flex:none;width:80px;height:80px;border-radius:22px;background:linear-gradient(180deg,#ffe27a,#f5b70a 60%,#b97800);color:#1c1000;font:400 52px/80px Anton;text-align:center;font-style:normal}
+.st span{font-weight:800;font-size:36px;line-height:1.2}
+.qrb{display:inline-block;background:#fff;border-radius:36px;padding:26px;box-shadow:0 0 0 8px #f5b70a,0 0 80px rgba(245,183,10,.55)}
+.qrb img{display:block;width:420px;height:420px}
+.url{display:inline-block;margin-top:40px;font:400 64px/1 Anton;letter-spacing:2px;padding:20px 40px 14px;border-radius:24px;background:rgba(0,0,0,.55);border:4px solid #f5b70a;color:#fff}
+.lb{position:absolute;left:0;right:0;height:70px;background:#000}
+</style></head><body>
+<div id="v">
+ <div class="L bgN" id="bgN"></div>
+ <div class="L bgR" id="bgR" style="opacity:0"></div>
+ <div class="L bgA" id="bgA" style="opacity:0"></div>
+ <div class="L mot" id="mot"></div>
+ <div class="L" id="beams"><div class="beam" id="b1" style="left:60px"></div><div class="beam" id="b2" style="left:720px"></div><div class="beam" id="b3" style="left:390px;opacity:.6"></div></div>
+ <div class="L dust" id="dust"></div>
+
+ <!-- S1 HOOK -->
+ <div class="L" id="s1">
+  <img src="logo.png" class="ab" id="lg1" style="left:50%;top:250px;height:330px;margin-left:-101px;filter:drop-shadow(0 0 40px rgba(255,200,60,.5))">
+  <div class="ab cx anton" id="stop" style="top:640px;font-size:260px;color:#ff3b4f;filter:drop-shadow(0 10px 0 #5a0010) drop-shadow(0 0 60px rgba(255,40,70,.6))">STOP!</div>
+  <div class="ab cx" style="top:960px"><div class="anton" id="h1a" style="font-size:84px">Pendaftaran <span style="color:#ff3b4f">Gelombang 1</span></div><div class="anton gold sh" id="h1b" style="font-size:150px;margin-top:6px">Segera</div><div class="anton gold sh" id="h1c" style="font-size:150px">Ditutup!</div></div>
+  <div class="ab cx" id="h1d" style="top:1420px"><span class="pill r">Kamu sudah daftar belum?</span></div>
+ </div>
+
+ <!-- S2 KENAPA -->
+ <div class="L" id="s2">
+  <div class="ab cx" style="top:240px"><div class="sc" id="k1" style="font-size:64px">Kenapa harus</div><div class="anton gold sh" id="k2" style="font-size:136px">Daftar sekarang?</div></div>
+  <div class="ab cx" id="k3" style="top:540px;padding:0 80px"><div style="display:inline-block;border-radius:28px;background:rgba(0,0,0,.45);border:3px solid #f5b70a;padding:24px 36px;font-weight:800;font-size:40px;line-height:1.3">Makin cepat daftar =<br><span style="color:#ffd65a;font-size:54px">makin panjang waktu latihan!</span></div></div>
+  <div class="rc" id="r1" style="top:800px"><div class="num">01</div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1c1000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><b>Pilih lagu yang pas</b><span>Ada waktu mencoba lagu yang paling cocok dengan karakter suaramu.</span></div>
+  <div class="rc" id="r2" style="top:1080px"><div class="num">02</div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1c1000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></div><b>Hafal lirik matang</b><span>Belajar lirik bahasa daerah tanpa buru-buru.</span></div>
+  <div class="rc" id="r3" style="top:1360px"><div class="num">03</div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1c1000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg></div><b>Video audisi lebih siap</b><span>Rekam berkali-kali, kirim versi terbaikmu.</span></div>
+ </div>
+
+ <!-- S3 LAGU DITENTUKAN -->
+ <div class="L" id="s3">
+  <div class="ab cx" style="top:300px"><div class="sc" id="l1" style="font-size:70px">Lagu audisi</div><div class="anton gold sh" id="l2" style="font-size:150px">Sudah<br>ditentukan!</div></div>
+  <div class="ab cx" id="l3" style="top:780px;font-weight:800;font-size:44px;padding:0 90px;line-height:1.3">Pilih <span style="color:#ffd65a">1 lagu Dayak</span> sesuai kategorimu</div>
+  <div class="ab" id="l4" style="left:80px;top:950px;width:440px;height:440px;border-radius:40px;background:linear-gradient(160deg,#1f4fc2,#0a1f5c);border:4px solid #f5b70a;text-align:center;padding-top:60px;box-shadow:0 20px 50px rgba(0,0,0,.5)"><div class="anton" style="font-size:56px">Kategori</div><div class="anton gold" style="font-size:110px">Umum</div><div class="anton" style="font-size:140px;color:#fff;margin-top:6px">25<span style="font-size:52px"> lagu</span></div></div>
+  <div class="ab" id="l5" style="right:80px;top:950px;width:440px;height:440px;border-radius:40px;background:linear-gradient(160deg,#d3304b,#6e0d20);border:4px solid #f5b70a;text-align:center;padding-top:60px;box-shadow:0 20px 50px rgba(0,0,0,.5)"><div class="anton" style="font-size:56px">Kategori</div><div class="anton gold" style="font-size:110px">Junior</div><div class="anton" style="font-size:140px;color:#fff;margin-top:6px">21<span style="font-size:52px"> lagu</span></div></div>
+ </div>
+
+ <!-- S4 UMUM -->
+ <div class="L" id="s4">
+  <div class="hd"><div class="anton gold sh" id="u1" style="font-size:120px">Kategori Umum</div><div id="u2" style="margin-top:22px"><span class="pill">Usia 17–35 th</span>&nbsp;&nbsp;<span class="pill" style="background:#fff">25 lagu</span></div></div>
+  <div class="lst" id="lsU"></div>
+  <div class="ab cx" id="u3" style="top:1490px;font-weight:800;font-size:34px;color:#cfdaff">Solo · Duo · Grup · Band</div>
+ </div>
+
+ <!-- S5 JUNIOR -->
+ <div class="L" id="s5">
+  <div class="hd"><div class="anton sh" id="j1" style="font-size:120px;color:#ffd9df">Kategori <span class="gold">Junior</span></div><div id="j2" style="margin-top:22px"><span class="pill r">Usia 7–16 th</span>&nbsp;&nbsp;<span class="pill" style="background:#fff">21 lagu</span></div></div>
+  <div class="lst j" id="lsJ"></div>
+  <div class="ab cx" id="j3" style="top:1490px;font-weight:800;font-size:34px;color:#ffd9df">Solo · didaftarkan bersama orang tua/wali</div>
+ </div>
+
+ <!-- S6 LIRIK & YOUTUBE -->
+ <div class="L" id="s6">
+  <div class="ab cx" style="top:240px"><div class="sc" id="y1" style="font-size:66px">Kabar baiknya...</div><div class="anton gold sh" id="y2" style="font-size:118px">Semua sudah siap!</div></div>
+  <div class="bc web" id="y3" style="top:560px">
+   <div class="bar"><i></i>daftar.dayakidol.com</div>
+   <div style="margin-top:28px;font:400 58px/1 Anton;text-transform:uppercase;color:#ffd65a">Unduh lirik (PDF)</div>
+   <div style="margin-top:10px;font-weight:700;font-size:30px;color:#cfdaff">Buka bagian <b style="color:#fff">Daftar Lagu Audisi</b>, klik judul lagunya</div>
+   <div style="margin-top:14px">
+    <div class="dl" id="d1">1. Bujang Kanyi <svg viewBox="0 0 24 24" fill="none" stroke="#6f8fff" stroke-width="2.6" stroke-linecap="round"><path d="M12 4v12M6 11l6 6 6-6M5 21h14"/></svg></div>
+    <div class="dl" id="d2">1. Panglima Burong <svg viewBox="0 0 24 24" fill="none" stroke="#ff8fa3" stroke-width="2.6" stroke-linecap="round"><path d="M12 4v12M6 11l6 6 6-6M5 21h14"/></svg></div>
+   </div>
+   <div class="ab" id="cur" style="left:520px;top:390px;width:70px"><svg viewBox="0 0 24 24"><path d="M5 2l14 10-6 1.5 3.5 7-3 1.5-3.5-7L5 19z" fill="#fff" stroke="#000" stroke-width="1.2"/></svg></div>
+  </div>
+  <div class="bc yt" id="y4" style="top:1130px">
+   <div class="play"><svg viewBox="0 0 24 24" width="80" height="80"><path d="M8 5v14l11-7z" fill="#fff"/></svg></div>
+   <div><div style="font-weight:800;font-size:30px;color:#555">Dengarkan di YouTube</div><div style="font:400 92px/1 Anton;color:#111;margin-top:6px">TINOAMEE</div><div style="font-weight:700;font-size:28px;color:#333;margin-top:8px">Cari judulnya, dengarkan & pelajari</div></div>
+  </div>
+ </div>
+
+ <!-- S7 CARA DAFTAR -->
+ <div class="L" id="s7">
+  <div class="ab cx" style="top:220px"><div class="sc" id="c1" style="font-size:64px">Gampang banget!</div><div class="anton gold sh" id="c2" style="font-size:130px">Cara daftar</div></div>
+  <div class="ab cx" id="c3" style="top:500px"><div class="qrb"><img src="qr.png"></div></div>
+  <div class="ab cx" id="c4" style="top:1000px;font:400 54px/1 Anton;letter-spacing:2px">Scan QR / buka <span style="color:#ffd65a">daftar.dayakidol.com</span></div>
+  <div class="ab" style="left:0;right:0;top:1100px">
+   <div class="st" id="t1"><i>1</i><span>Isi formulir pendaftaran</span></div>
+   <div class="st" id="t2"><i>2</i><span>Unggah bukti transfer</span></div>
+   <div class="st" id="t3"><i>3</i><span>Gabung grup WhatsApp peserta</span></div>
+  </div>
+ </div>
+
+ <!-- S8 CTA -->
+ <div class="L" id="s8">
+  <div class="L alarm" id="al"></div>
+  <div class="ab cx" style="top:210px"><div class="anton" id="e1" style="font-size:66px;color:#ffd9df">Gelombang 1 ditutup</div><div class="anton gold sh" id="e2" style="font-size:170px">20 Desember</div><div id="e3" style="margin-top:16px"><span class="pill r">Batas akhir: 3 Januari 2027</span></div></div>
+  <div class="ab cx" id="e4" style="top:690px"><div class="anton sh" style="font-size:120px">Jangan tunggu</div><div class="anton sh" style="font-size:120px;color:#ff3b4f">detik terakhir!</div></div>
+  <div class="ab" id="e5" style="left:0;right:0;top:1000px;text-align:center">
+   <div style="display:inline-flex;align-items:center;gap:30px;background:#fff;border-radius:34px;padding:22px 40px 22px 22px;color:#1a0d00;box-shadow:0 0 0 6px #f5b70a,0 0 70px rgba(245,183,10,.5)">
+    <img src="qr.png" style="width:280px;height:280px">
+    <div style="text-align:left"><div style="font:400 64px/1 Anton;text-transform:uppercase">Daftar<br>sekarang!</div><div style="font-weight:800;font-size:30px;margin-top:14px">daftar.dayakidol.com</div><div style="font-weight:700;font-size:26px;margin-top:6px;color:#444">WA 0821-7888-898</div></div>
+   </div>
+  </div>
+  <img src="logo.png" class="ab" id="e6" style="left:50%;top:1360px;height:200px;margin-left:-61px">
+  <div class="ab cx" id="e7" style="top:1580px;font-weight:800;font-size:30px;letter-spacing:6px;color:#ffd65a">@DAYAKIDOL · #DAYAKIDOLSEASON2</div>
+ </div>
+
+ <div class="L flash" id="fl"></div>
+ <div class="L vig"></div>
+ <div class="L grain"></div>
+ <div class="tag" id="tg"><i></i>DAYAK IDOL SEASON 2</div>
+</div>
+<script>
+const T=91, B=0.225, P=0.6; const bt=k=>+(B+P*k).toFixed(3);
+const $=s=>document.querySelector(s);
+function anim(sel,kf,s,d,e='cubic-bezier(.2,.8,.2,1)',f='both'){document.querySelectorAll(sel).forEach(el=>el.animate(kf,{delay:s*1000,duration:d*1000,fill:f,easing:e}))}
+function win(sel,s,e,fi=.15,fo=.15){const k=[{opacity:0,offset:0}];if(s>0)k.push({opacity:0,offset:s/T});k.push({opacity:1,offset:Math.min((s+fi)/T,1)});if(e<T){k.push({opacity:1,offset:(e-fo)/T});k.push({opacity:0,offset:e/T});k.push({opacity:0,offset:1});}else k.push({opacity:1,offset:1});
+ document.querySelectorAll(sel).forEach(el=>el.animate(k,{duration:T*1000,fill:'both'}))}
+const slam=(sel,s)=>anim(sel,[{opacity:0,transform:'scale(2.4)',filter:'blur(12px)'},{opacity:1,transform:'scale(.96)',filter:'blur(0)',offset:.7},{opacity:1,transform:'scale(1)',filter:'blur(0)'}],s,.42);
+const up=(sel,s,d=.5)=>anim(sel,[{opacity:0,transform:'translateY(90px)'},{opacity:1,transform:'none'}],s,d);
+const fromL=(sel,s)=>anim(sel,[{opacity:0,transform:'translateX(-700px) skewX(-12deg)'},{opacity:1,transform:'translateX(20px) skewX(0)',offset:.75},{opacity:1,transform:'none'}],s,.5);
+const fromR=(sel,s)=>anim(sel,[{opacity:0,transform:'translateX(700px) skewX(12deg)'},{opacity:1,transform:'translateX(-20px) skewX(0)',offset:.75},{opacity:1,transform:'none'}],s,.5);
+const pop=(sel,s)=>anim(sel,[{opacity:0,transform:'scale(.3) rotate(-8deg)'},{opacity:1,transform:'scale(1.08)',offset:.7},{opacity:1,transform:'none'}],s,.45);
+const fx=(sel,s,d=.35,o=.9)=>anim(sel,[{opacity:0},{opacity:o,offset:.15},{opacity:0}],s,d,'ease-out','none');
+// lists
+const LU=['Bujang Kanyi','Buntat Gawai','Akaidai','Dara Lemau','Tumas Pas','Kedirik','Bukit Kujau','Nyampeatn Cinta','Ahe ke Cinta Nian','Aku Meh Dik','Di Dudi Ikau Belaki','Waktu SMA','Agik Sayang Sayangnya','Idupku Idupnyu','Tuak vs Arak','Nuan Pengandal Atiku','Kolok Kolok','Jinya Jinya','Mati Salai','Gajah','Anang Mabuk','Info Gawai','Nerampak Rampuk Resam',"We' Ipon",'Angkamor'];
+const LJ=['Panglima Burong','Joget Iban','Hari Hari Mengumpan Babi','Tanah Kita Dayak','Ngidup Diri','Landak Barenyah','Pantun Batu Jato',"Kasih Sayang Uwe'",'Ensaid Panjang','Pantun Tiktok','Balai Agas','Ngabang Ke Sarawak Malaysia','Nada Cinta Sanggau','Inje Diri Ka Rumah Radakng','Dek Kumang Gawai','Slamat Nyambut Ari Gawai','Hepi Ba Ari Gawai','Ari Gawai Ohha','Sungai Utik','Sabah Sabah','Nabau Puaka'];
+function fill(id,arr,pre){const half=Math.ceil(arr.length/2);const el=$(id);let h='';for(let r=0;r<half;r++){for(const c of [r,r+half]){if(c<arr.length)h+=`<div id="${pre}${c}"><i>${c+1}.</i>${arr[c]}</div>`;else h+='<span></span>'}}el.innerHTML=h}
+fill('#lsU',LU,'u');fill('#lsJ',LJ,'j');
+// scene times
+const S2=bt(14),S3=bt(48),S4=bt(56),S5=bt(80),S6=bt(100),S7=bt(114),S8=bt(130);
+win('#s1',0,S2,.05,.2);win('#s2',S2,S3);win('#s3',S3,S4);win('#s4',S4,S5);win('#s5',S5,S6);win('#s6',S6,S7);win('#s7',S7,S8);win('#s8',S8,T);
+win('#bgR',S5,S6,.3,.3);win('#bgA',S8,T,.3,.1);
+// ambient
+anim('#mot',[{backgroundPosition:'0 0'},{backgroundPosition:'0 -1200px'}],0,T,'linear');
+anim('#dust',[{backgroundPosition:'0 0'},{backgroundPosition:'-200px -2600px'}],0,T,'linear');
+document.querySelectorAll('.beam').forEach((b,i)=>b.animate([{transform:`rotate(${i%2?-16:16}deg)`},{transform:`rotate(${i%2?14:-14}deg)`}],{duration:P*8*1000,iterations:Infinity,direction:'alternate',easing:'ease-in-out',delay:-i*1200}));
+anim('#tg',[{opacity:0},{opacity:1}],.2,.6);
+// S1
+pop('#lg1',.15);slam('#stop',bt(1));
+anim('#stop',[{transform:'translateX(0)'},{transform:'translateX(-14px)'},{transform:'translateX(14px)'},{transform:'translateX(0)'}],bt(1)+.45,.25,'linear','forwards');
+fromL('#h1a',bt(5));slam('#h1b',bt(6));slam('#h1c',bt(7));up('#h1d',bt(10));
+fx('#fl',bt(1),.3,.8);fx('#fl',bt(6),.25,.5);fx('#fl',bt(7),.25,.5);
+anim('#lg1',[{transform:'scale(1)'},{transform:'scale(1.06)'},{transform:'scale(1)'}],.6,S2-.6,'ease-in-out','forwards');
+// S2
+up('#k1',S2+.05);slam('#k2',bt(15));pop('#k3',bt(18));
+fromL('#r1',bt(24));fromR('#r2',bt(32));fromL('#r3',bt(40));fx('#fl',S2,.3,.6);
+for(const [id,s] of [['#r1',bt(24)],['#r2',bt(32)],['#r3',bt(40)]]){anim(id+' .ic',[{transform:'scale(1)'},{transform:'scale(1.15) rotate(-6deg)'},{transform:'scale(1)'}],s+.5,.6,'ease-out','forwards')}
+// S3
+up('#l1',S3+.05);slam('#l2',bt(49));up('#l3',bt(51));fromL('#l4',bt(52));fromR('#l5',bt(53));fx('#fl',S3,.3,.7);
+// S4 umum
+slam('#u1',S4+.05);up('#u2',bt(57));up('#lsU',bt(58),.4);
+LU.forEach((s,i)=>anim('#u'+i,[{opacity:0,transform:'translateX(-40px)'},{opacity:1,transform:'none'}],bt(58)+.3+ (i%13)*.12+(i>=13?.06:0),.35));
+up('#u3',bt(66));fx('#fl',S4,.3,.6);
+// glow sweep on umum items
+LU.forEach((s,i)=>anim('#u'+i,[{color:'#fff',textShadow:'none'},{color:'#ffe27a',textShadow:'0 0 18px rgba(255,214,90,.9)',offset:.3},{color:'#fff',textShadow:'none'}],bt(68)+i*.22,.9,'ease-out','none'));
+// S5 junior
+slam('#j1',S5+.05);up('#j2',bt(81));up('#lsJ',bt(82),.4);
+LJ.forEach((s,i)=>anim('#j'+i,[{opacity:0,transform:'translateX(-40px)'},{opacity:1,transform:'none'}],bt(82)+.3+(i%11)*.12+(i>=11?.06:0),.35));
+up('#j3',bt(88));fx('#fl',S5,.3,.6);
+LJ.forEach((s,i)=>anim('#j'+i,[{color:'#fff',textShadow:'none'},{color:'#ffd9df',textShadow:'0 0 18px rgba(255,120,150,.9)',offset:.3},{color:'#fff',textShadow:'none'}],bt(90)+i*.22,.9,'ease-out','none'));
+// S6
+up('#y1',S6+.05);slam('#y2',bt(101));fromL('#y3',bt(103));
+anim('#cur',[{transform:'translate(300px,300px)',opacity:0},{transform:'translate(0,0)',opacity:1,offset:.6},{transform:'translate(0,0) scale(.85)',offset:.8},{transform:'translate(0,0) scale(1)',opacity:1}],bt(104),1.1);
+anim('#d1',[{background:'rgba(111,143,255,0)'},{background:'rgba(111,143,255,.35)'},{background:'rgba(111,143,255,.0)'}],bt(104)+.9,.8,'ease-out','none');
+fromR('#y4',bt(108));anim('#y4 .play',[{transform:'scale(1)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],bt(109),P*2,'ease-in-out');
+anim('#y4 .play',[{transform:'scale(1)'},{transform:'scale(1.12)'},{transform:'scale(1)'}],bt(111),P*2,'ease-in-out','forwards');
+fx('#fl',S6,.3,.6);
+// S7
+up('#c1',S7+.05);slam('#c2',bt(115));pop('#c3',bt(117));up('#c4',bt(119));
+anim('#c3 .qrb',[{boxShadow:'0 0 0 8px #f5b70a,0 0 40px rgba(245,183,10,.3)'},{boxShadow:'0 0 0 14px #ffe27a,0 0 120px rgba(245,183,10,.8)'},{boxShadow:'0 0 0 8px #f5b70a,0 0 40px rgba(245,183,10,.3)'}],bt(118),P*4,'ease-in-out');
+fromL('#t1',bt(121));fromL('#t2',bt(123));fromL('#t3',bt(125));fx('#fl',S7,.3,.6);
+// S8
+fx('#fl',S8,.4,.9);up('#e1',S8+.05);slam('#e2',bt(131));pop('#e3',bt(133));
+anim('#al',[{opacity:0},{opacity:1},{opacity:0}],S8,P*2,'ease-in-out');
+anim('#al',[{opacity:0},{opacity:.8},{opacity:0}],S8+P*2,P*2,'ease-in-out','forwards');
+anim('#al',[{opacity:0},{opacity:.8},{opacity:0}],S8+P*4,P*2,'ease-in-out','forwards');
+slam('#e4',bt(136));pop('#e5',bt(140));pop('#e6',bt(143));up('#e7',bt(144));
+anim('#e5',[{transform:'scale(1)'},{transform:'scale(1.04)'},{transform:'scale(1)'}],bt(146),P*2,'ease-in-out','forwards');
+</script></body></html>
