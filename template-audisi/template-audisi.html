@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Template bingkai video audisi online Dayak Idol S2</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:transparent;display:flex;flex-wrap:wrap;gap:40px;padding:40px}
+body.prev{background:#333}
+/* jendela video: 16:9 */
+:root{--wx:36px;--wy:700px;--ww:1008px;--wh:567px;--g:#F5B70A;--g2:#FFD65A}
+.t{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:"Plus Jakarta Sans",sans-serif;color:#fff;
+ --a:#0A1F5C;--b:#061440;--c:#1f4fc2;--soft:#cfdaff}
+.t.junior{--a:#8f1229;--b:#3d0711;--c:#d3304b;--soft:#ffd9df}
+.bg{position:absolute;inset:0;background:radial-gradient(90% 45% at 50% 18%,var(--c),var(--a) 55%,var(--b));
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1080' height='1920'%3E%3Cpath fill-rule='evenodd' d='M0 0H1080V1920H0Z M64 700H1016A28 28 0 0 1 1044 728V1239A28 28 0 0 1 1016 1267H64A28 28 0 0 1 36 1239V728A28 28 0 0 1 64 700Z'/%3E%3C/svg%3E")}
+.bg::before{content:"";position:absolute;inset:0;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cg fill='none' stroke='%23F5B70A' stroke-width='3'%3E%3Cpath d='M70 8 132 70 70 132 8 70Z'/%3E%3Cpath d='M70 38 102 70 70 102 38 70Z'/%3E%3C/g%3E%3Ccircle cx='70' cy='70' r='8' fill='%23F5B70A'/%3E%3C/svg%3E");background-size:140px}
+.bg::after{content:"";position:absolute;left:140px;top:-60px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(255,214,90,.35),rgba(245,183,10,.06) 55%,transparent 70%)}
+.win{position:absolute;left:calc(var(--wx) - 10px);top:calc(var(--wy) - 10px);width:calc(var(--ww) + 20px);height:calc(var(--wh) + 20px);border-radius:36px;border:10px solid var(--g);box-shadow:0 0 0 3px rgba(0,0,0,.35),0 0 40px rgba(255,214,90,.35)}
+.win i{position:absolute;width:70px;height:70px;border:8px solid #fff;}
+.win i:nth-child(1){left:-22px;top:-22px;border-right:0;border-bottom:0;border-radius:30px 0 0 0}
+.win i:nth-child(2){right:-22px;top:-22px;border-left:0;border-bottom:0;border-radius:0 30px 0 0}
+.win i:nth-child(3){left:-22px;bottom:-22px;border-right:0;border-top:0;border-radius:0 0 0 30px}
+.win i:nth-child(4){right:-22px;bottom:-22px;border-left:0;border-top:0;border-radius:0 0 30px 0}
+.rec{position:absolute;left:62px;top:722px;display:flex;align-items:center;gap:10px;font:800 24px/1 "Plus Jakarta Sans";letter-spacing:2px;background:rgba(0,0,0,.45);padding:10px 16px;border-radius:99px}
+.rec b{width:16px;height:16px;border-radius:50%;background:#ff3b4f;box-shadow:0 0 10px #ff3b4f}
+.top{position:absolute;left:0;right:0;top:70px;display:flex;flex-direction:column;align-items:center}
+.top img{height:330px;filter:drop-shadow(0 14px 24px rgba(0,0,0,.5))}
+.ttl{margin-top:16px;font:400 92px/1 Anton,sans-serif;letter-spacing:3px;text-transform:uppercase;text-shadow:0 6px 18px rgba(0,0,0,.4)}
+.sub{margin-top:14px;display:flex;gap:14px;align-items:center}
+.pill{font:400 34px/1 Anton,sans-serif;letter-spacing:4px;padding:13px 26px 11px;border-radius:99px;background:linear-gradient(180deg,var(--g2),var(--g));color:#1c1400}
+.pill.o{background:rgba(255,255,255,.1);border:3px solid var(--g2);color:var(--g2)}
+.card{position:absolute;left:36px;right:36px;top:1310px;height:250px;border-radius:34px;background:rgba(0,0,0,.28);border:3px solid rgba(255,214,90,.55);display:flex;align-items:center;gap:30px;padding:0 36px}
+.no{flex:none;width:190px;height:190px;border-radius:28px;background:linear-gradient(180deg,#fffbe6,var(--g2) 40%,var(--g) 70%,#b97800);color:var(--b);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.no small{font:800 22px/1 "Plus Jakarta Sans";letter-spacing:3px;text-transform:uppercase}
+.no b{font:400 104px/1 Anton,sans-serif;margin-top:6px}
+.info{flex:1;min-width:0}
+.info .lb{font:800 22px/1 "Plus Jakarta Sans";letter-spacing:4px;color:var(--g2);text-transform:uppercase}
+.nm{margin-top:10px;font:800 60px/1.08 "Plus Jakarta Sans";white-space:nowrap}
+.wl{margin-top:14px;display:inline-flex;gap:12px;align-items:center;font-weight:700;font-size:30px;color:var(--soft)}
+.wl span{font-weight:800;color:#1c1400;background:var(--g2);padding:6px 16px;border-radius:99px;font-size:26px}
+.kosong .nm{color:transparent;border-bottom:3px dashed rgba(255,255,255,.35);height:66px}
+.kosong .wl{color:transparent} .kosong .wl span{opacity:.0}
+.kosong .no b{color:transparent}
+.ft{position:absolute;left:0;right:0;top:1600px;text-align:center}
+.ft .scr{font:400 52px/1.1 "Kaushan Script",cursive;color:var(--g2)}
+.ft .tx{margin-top:12px;font-weight:700;font-size:30px;color:var(--soft)}
+.ft .tx b{color:#fff}
+.strip{position:absolute;left:0;right:0;bottom:0;height:44px;border-top:4px solid var(--g);
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='40'%3E%3Crect width='68' height='40' fill='%23061440'/%3E%3Cpath d='M0 40 17 8 34 40 51 8 68 40' fill='none' stroke='%23F5B70A' stroke-width='4'/%3E%3Cpath d='M34 16 42 24 34 32 26 24Z' fill='%23FFD65A'/%3E%3C/svg%3E") repeat-x}
+/* pratinjau: contoh video di jendela */
+.demo{position:absolute;left:var(--wx);top:var(--wy);width:var(--ww);height:var(--wh);border-radius:28px;overflow:hidden;background:linear-gradient(135deg,#3b3b4f,#16161f);display:grid;place-items:center;color:#aab;font:700 34px/1.3 "Plus Jakarta Sans";text-align:center}
+</style></head><body>
+<script>
+const W={Sanggau:1,Sintang:1,'Kapuas Hulu':1,Melawi:1,Sekadau:1,Landak:2,Bengkayang:2,Mempawah:2,Singkawang:2,Sambas:2,Pontianak:3,'Kubu Raya':3,Ketapang:4,'Kayong Utara':4};
+/* DATA PESERTA — tambah baris baru di sini: [kategori 'umum'/'junior', nomor, nama, kota] */
+const P=[
+ ['umum',1,'Deri','Sanggau'],['umum',2,"Fhedro Ochto De'Kenzo",'Sintang'],['umum',3,'Abi Aristo','Bengkayang'],['umum',4,'Diah Puji Lestari','Pontianak'],['umum',5,'Tomi','Sintang'],
+ ['junior',1,'Jolly Jeanne','Pontianak'],['junior',2,'Aurea Laura Agnesi','Sintang'],['junior',3,'Gregoria Frincessa Letycia Pamoras','Ketapang'],
+ ['umum',0,'',''],['junior',0,'','']];
+const prev=location.search.includes('prev'); if(prev) document.body.classList.add('prev');
+document.body.innerHTML=P.map(([k,n,nm,kota])=>{const id=n?`${k}-${String(n).padStart(2,'0')}`:`${k}-kosong`;
+ const lab=k==='umum'?'KATEGORI UMUM':'KATEGORI JUNIOR';
+ return `<div class="t ${k} ${n?'':'kosong'}" id="${id}"><div class="bg"></div>
+ ${prev?'<div class="demo">VIDEO PESERTA<br><small style="font-size:26px">landscape 16:9</small></div>':''}
+ <div class="win"><i></i><i></i><i></i><i></i></div><div class="rec"><b></b>AUDISI ONLINE</div>
+ <div class="top"><img src="../logo.png" alt=""><div class="ttl">Audisi Online</div><div class="sub"><span class="pill">SEASON 2</span><span class="pill o">${lab}</span></div></div>
+ <div class="card"><div class="no"><small>No. peserta</small><b>${n?String(n).padStart(2,'0'):'00'}</b></div><div class="info"><div class="lb">${k==='umum'?'Peserta Umum':'Peserta Junior'}</div><div class="nm">${nm||'Nama'}</div>
+ <div class="wl"><span>${n?'WILAYAH '+(W[kota]||''):'WILAYAH'}</span>${kota||'Kota'}</div></div></div>
+ <div class="ft"><div class="scr">Dukung idolamu!</div><div class="tx">Vote di <b>dayakidol.com</b> · IG &amp; TikTok <b>@dayakidol</b></div></div>
+ <div class="strip"></div></div>`}).join('');
+document.fonts.ready.then(()=>{document.querySelectorAll('.nm').forEach(e=>{let s=60;while(e.scrollWidth>e.clientWidth&&s>30){s-=2;e.style.fontSize=s+'px'}
+ if(e.scrollWidth>e.clientWidth){e.style.whiteSpace='normal';e.style.fontSize='38px'}});document.body.dataset.ok=1});
+</script></body></html>

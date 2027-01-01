@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Sumber flyer Dayak Idol S2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1F5C;--navy2:#061440;--blue:#1A3F9E;--gold:#F5B70A;--gold2:#FFD65A;--sh:#7A4E00}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;display:flex;flex-wrap:wrap;gap:40px;padding:40px}
+.f{width:1080px;height:1440px;position:relative;overflow:hidden;color:#fff;font-family:"Plus Jakarta Sans",sans-serif;
+  background:radial-gradient(120% 70% at 78% 8%,var(--blue),var(--navy) 50%,var(--navy2));display:flex;flex-direction:column;padding:58px 80px 92px}
+.f.anak{background:radial-gradient(120% 70% at 78% 8%,#c0263f,#7a0f22 52%,#3d0711)}
+.f.natal{background:radial-gradient(120% 70% at 50% 30%,#1A3F9E,#0A1F5C 45%,#04102e)}
+.f::before{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cg fill='none' stroke='%23F5B70A' stroke-width='3'%3E%3Cpath d='M70 8 132 70 70 132 8 70Z'/%3E%3Cpath d='M70 38 102 70 70 102 38 70Z'/%3E%3Cpath d='M0 0 20 20M140 0 120 20M0 140 20 120M140 140 120 120'/%3E%3C/g%3E%3Ccircle cx='70' cy='70' r='8' fill='%23F5B70A'/%3E%3C/svg%3E");background-size:140px}
+.f::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='34'%3E%3Crect width='68' height='34' fill='%23061440'/%3E%3Cpath d='M0 34 17 6 34 34 51 6 68 34' fill='none' stroke='%23F5B70A' stroke-width='4'/%3E%3Cpath d='M34 12 42 20 34 28 26 20Z' fill='%23FFD65A'/%3E%3C/svg%3E") repeat-x;border-top:4px solid var(--gold)}
+.f.anak::after{filter:hue-rotate(0deg)}
+.halo{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,214,90,.45),rgba(245,183,10,.08) 55%,transparent 70%);pointer-events:none}
+.hd{position:relative;display:flex;justify-content:space-between;align-items:flex-start}
+.hd img{height:224px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.hd .r{text-align:right;padding-top:14px}
+.tag{display:inline-block;font:400 34px/1 Anton,sans-serif;letter-spacing:4px;padding:14px 26px 12px;border-radius:99px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1400}
+.hd .r small{display:block;margin-top:14px;font-weight:700;font-size:26px;color:#cfdaff}
+.f.anak .hd .r small{color:#ffd9df}
+.bd{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
+.big{font:400 124px/.95 Anton,sans-serif;text-transform:uppercase;letter-spacing:1px;text-shadow:0 8px 24px rgba(0,0,0,.35)}
+.gold{font:400 120px/1 Anton,sans-serif;text-transform:uppercase;letter-spacing:4px;background:linear-gradient(180deg,#fffbe6,#ffe27a 30%,#f5b70a 52%,#b97800 56%,#ffd65a 82%,#fff1b0);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 7px 0 #7a4e00)}
+.scr{font:400 64px/1.15 "Kaushan Script",cursive;color:var(--gold2)}
+.tx{font-size:34px;line-height:1.45;color:#dbe4ff;font-weight:500}
+.f.anak .tx{color:#ffe3e8}
+.tx b{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:16px}
+.chips span{font-size:32px;font-weight:700;padding:14px 28px;border-radius:99px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.22)}
+.chips span.g{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1400;border-color:transparent}
+.ls{list-style:none;display:grid;gap:14px}
+.ls li{display:flex;gap:24px;align-items:center;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.15);border-radius:24px;padding:15px 26px;font-size:30px;font-weight:600;line-height:1.3}
+.ls li i{flex:none;width:52px;height:52px;border-radius:16px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1400;display:grid;place-items:center;font:400 34px/1 Anton,sans-serif;font-style:normal}
+.ls.x li i{background:#e2445c;color:#fff}
+.ls.c li i{background:#fff;color:var(--navy);font-size:36px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border-radius:30px;padding:32px 32px 30px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.18);font-size:28px;line-height:1.45;color:#dbe4ff}
+.card b.h{display:block;font:400 56px/1 Anton,sans-serif;color:#fff;margin-bottom:12px;text-transform:uppercase}
+.card.an{background:linear-gradient(160deg,rgba(192,38,63,.55),rgba(122,15,34,.55));border-color:#ff8fa3}
+.card.go{background:rgba(245,183,10,.15);border-color:var(--gold2)}
+.card.go b.h{color:var(--gold2)}
+.ft{position:relative;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:36px}
+.ft .l{white-space:nowrap;font-size:28px;line-height:1.6;color:#cfdaff;font-weight:600}
+.f.anak .ft .l{color:#ffd9df}
+.ft .l b{color:var(--gold2);font-size:32px}
+.mp{margin-bottom:18px}
+.mp small{display:block;font:400 22px/1 Anton,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--gold2);margin-bottom:10px}
+.mp div{display:flex;gap:14px}
+.mp.r{margin-bottom:0;text-align:right}.mp.r div{justify-content:flex-end}
+.mp img{width:96px;height:96px;border-radius:18px;background:#000;border:3px solid var(--gold);object-fit:contain;padding:3px;box-shadow:0 8px 18px rgba(0,0,0,.4)}
+
+.qr{display:flex;align-items:center;gap:22px;background:#fff;color:var(--navy);border-radius:30px;padding:18px 30px 18px 18px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.qr img{width:210px;height:210px;display:block}
+.qr span{font-size:26px;font-weight:700;line-height:1.35}
+.qr span b{display:block;font:400 42px/1.05 Anton,sans-serif;text-transform:uppercase;margin-bottom:8px}
+.pill{align-self:flex-start;display:inline-block;font-weight:800;font-size:30px;padding:12px 26px;border-radius:99px;background:rgba(255,255,255,.12);border:2px solid var(--gold2);color:var(--gold2)}
+.cnt{font:400 500px/.8 Anton,sans-serif;text-align:center;background:linear-gradient(180deg,#fffbe6,#ffd65a 45%,#f5b70a 55%,#b97800);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 12px 0 #7a4e00);margin-bottom:40px}
+.lagu{columns:2;column-gap:30px;font-size:25px;line-height:1.5;font-weight:600;color:#e6ecff}
+.lagu li{break-inside:avoid;margin-left:34px}
+.lagu li::marker{color:var(--gold2);font-weight:800}
+.vs{display:grid;grid-template-columns:210px 1fr 1fr;border-radius:28px;overflow:hidden;border:2px solid rgba(255,255,255,.18);font-size:27px;line-height:1.35}
+.vs div{padding:20px 22px;border-bottom:2px solid rgba(255,255,255,.1)}
+.vs .k{font-weight:800;color:#9fb3ea;background:rgba(0,0,0,.15)}
+.vs .s1{background:rgba(255,255,255,.04);color:#cfd8f5}
+.vs .s2{background:rgba(245,183,10,.14);color:#fff;font-weight:700}
+.vs .th{font:400 40px/1 Anton,sans-serif;color:#fff;background:rgba(0,0,0,.25)}
+.vs .th.g{color:var(--gold2)}
+.ctr{text-align:center;align-items:center}
+.lg-big{height:520px;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))}
+</style></head><body>
+<script>
+const QR='../qr.png', LOGO='../logo.png';
+const MP='<div class="mp"><small>Media Partner Official</small><div><img src="media-partner/mp-folkkh.png" alt="FOLK.KH"><img src="media-partner/mp-sekadau-update.png" alt="Sekadau Update"><img src="media-partner/mp-ppdk-official.png" alt="PPDK Official"></div></div>';
+const LU=['Bujang Kanyi','Buntat Gawai','Akaidai','Dara Lemau','Tumas Pas','Kedirik','Iyang Kerabat','Bukit Kujau','Nyampeatn Cinta','Ahe ke Cinta Nian','Aku Meh Dik','Di Dudi Ikau Belaki','Waktu SMA','Agik Sayang Sayangnya','Idupku Idupnyu','Tuak vs Arak','Nuan Pengandal Atiku','Kolok Kolok','Jinya Jinya','Mati Salai','Gajah','Anang Mabuk','Info Gawai','Nerampak Rampuk Resam',"We' Ipon",'Angkamor'];
+const LA=['Panglima Burong','Joget Iban','Hari Hari Mengumpan Babi','Tanah Kita Dayak','Ngidup Diri','Landak Barenyah','Pantun Batu Jato',"Kasih Sayang Uwe'",'Pantun Ketapang Sejahtera','Ensaid Panjang','Pantun Tiktok','Balai Agas','Ngabang Ke Sarawak Malaysia','Nada Cinta Sanggau','Inje Diri Ka Rumah Radakng','Dek Kumang Gawai','Slamat Nyambut Ari Gawai','Hepi Ba Ari Gawai','Ari Gawai Ohha','Sungai Utik','Sabah Sabah','Nabau Puaka'];
+const W=[['Wilayah 1',['Kapuas Hulu','Sintang','Melawi','Sekadau','Sanggau']],['Wilayah 2',['Landak','Bengkayang','Mempawah','Singkawang','Sambas']],['Wilayah 3',['Pontianak','Kubu Raya']],['Wilayah 4',['Ketapang','Kayong Utara']]];
+const ls=(a,c='')=>'<ul class="ls '+c+'">'+a.map((x,i)=>'<li><i>'+(c==='x'?'✕':c==='c'?'✓':i+1)+'</i><span>'+x+'</span></li>').join('')+'</ul>';
+const chips=a=>'<div class="chips">'+a.map(x=>x[0]==='*'?'<span class="g">'+x.slice(1)+'</span>':'<span>'+x+'</span>').join('')+'</div>';
+const sp=h=>'<div style="height:'+h+'px"></div>';
+const kat='<div class="cards"><div class="card"><b class="h">Umum</b>17–35 tahun<br>Solo · Duo · Grup · Band<br><b style="color:#fff">Rp100.000</b></div><div class="card an"><b class="h">Junior</b>7–16 tahun<br>Solo<br><b style="color:#fff">Rp50.000</b></div></div>';
+/* [file, tema, label kanan, isi, qr(1/0), teks kiri footer] */
+const F=[
+['01-06des-teaser','',  'Segera hadir', `<div class="ctr bd" style="display:flex;flex-direction:column;justify-content:center"><div class="scr">Panggung itu kembali</div>${sp(20)}<div class="big" style="font-size:150px">Besok<br>pendaftaran<br>dibuka</div>${sp(34)}<div class="gold" style="font-size:96px">7 Desember 2026</div>${sp(26)}<div class="tx">Dayak Idol Season 2 · 2027</div></div>`,0,'Nantikan di <b>@dayakidol</b>'],
+['02-07des-gelombang1-dibuka','','Pendaftaran online', `<div class="scr">Resmi dibuka!</div><div class="big">Pendaftaran<br>gelombang 1</div>${sp(18)}<div class="gold" style="font-size:110px">7 – 20 Des 2026</div>${sp(40)}${kat}${sp(26)}<div class="tx">Terbuka untuk siapa pun yang siap menyanyikan lagu Dayak.</div>`,1],
+['03-08des-season1-vs-season2','','Apa bedanya?', `<div class="big" style="font-size:112px">Season 1<br><span style="color:var(--gold2)">vs Season 2</span></div>${sp(36)}<div class="vs"><div class="th"></div><div class="th">Season 1</div><div class="th g">Season 2</div>
+<div class="k">Kategori</div><div class="s1">Umum saja</div><div class="s2">Umum + Junior</div>
+<div class="k">Penampilan</div><div class="s1">Perorangan</div><div class="s2">Solo, duo, grup, band</div>
+<div class="k">Pendaftaran</div><div class="s1">Tidak ada</div><div class="s2">Online, 2 gelombang</div>
+<div class="k">Seleksi awal</div><div class="s1">Langsung audisi offline</div><div class="s2">Seleksi video online</div>
+<div class="k" style="border:0">Lagu</div><div class="s1" style="border:0">—</div><div class="s2" style="border:0">Daftar lagu Dayak yang ditentukan</div></div>`,1],
+['04-09des-kategori-umum','','Kategori', `<div class="scr">Usia 17–35 tahun</div><div class="big" style="font-size:170px">Kategori<br><span style="color:var(--gold2)">umum</span></div>${sp(36)}${chips(['*Solo','Duo · 2 orang','Grup · 3–10 orang','Band · 2–12 orang'])}${sp(34)}<div class="tx"><b>Rp100.000</b> per penampilan · pilih 1 dari <b>26 lagu audisi</b> kategori Umum.</div>`,1],
+['05-10des-kategori-junior','anak','Baru di Season 2', `<div class="scr">Si kecil bersuara emas?</div><div class="big" style="font-size:170px">Kategori<br><span style="color:var(--gold2)">junior</span></div>${sp(36)}${chips(['*Usia 7–16 tahun','Solo','Rp50.000'])}${sp(34)}<div class="tx">Didaftarkan bersama <b>orang tua/wali</b>. Pilih 1 dari <b>22 lagu audisi</b> kategori Junior.</div>`,1],
+['06-11des-cara-daftar','','Langkah demi langkah', `<div class="big" style="font-size:120px">Cara <span style="color:var(--gold2)">daftar</span></div>${sp(30)}${ls(['Scan QR atau buka <b>daftar.dayakidol.com</b>, isi formulir','Transfer sesuai kategori, unggah bukti','Gabung grup WhatsApp peserta','Lolos kurasi → dapat <b>nomor peserta</b>','Kirim video nyanyi ke WhatsApp admin'])}`,1],
+...W.map((w,i)=>[`${String(7+i).padStart(2,'0')}-${12+i}des-wilayah-${i+1}`,'','Ini panggungmu', `<div class="scr">Dayak Idol</div><div class="big" style="font-size:190px">${w[0]}</div>${sp(40)}${chips(w[1])}${sp(40)}<div class="tx">Pilih kabupaten/kota asalmu di formulir, otomatis masuk <b>${w[0]}</b>. Kategori Umum &amp; Junior.</div>${sp(16)}<div class="tx" style="color:var(--gold2);font-weight:800">Tag teman sedaerahmu yang suaranya wajib ikut!</div>`,1]),
+['11-16des-syarat-video','','Video audisi', `<div class="scr">Siapkan videomu</div><div class="big" style="font-size:120px">Syarat video</div>${sp(30)}${ls(['HP <b>mendatar (landscape)</b>, wajah &amp; badan jelas','<b>Acapella</b> atau <b>diiringi musik</b> (1 alat atau lebih)','Direkam langsung, <b>tanpa proses mixing</b>','<b>Band wajib</b> dengan musik','Dikirim ke WA admin <b>setelah dapat nomor peserta</b>'])}`,1],
+['12-17des-daftar-lagu','','H-3 Gelombang 1', `<div class="big" style="font-size:84px">Pilih 1 lagu <span style="color:var(--gold2)">audisi</span></div>${sp(22)}<div class="pill">Umum · 26 lagu</div>${sp(14)}<ol class="lagu" style="columns:3;font-size:20.5px;line-height:1.38">${LU.map(s=>'<li>'+s+'</li>').join('')}</ol>${sp(20)}<div class="pill" style="border-color:#ff8fa3;color:#ffb3c0">Junior · 22 lagu</div>${sp(14)}<ol class="lagu" style="columns:3;font-size:20.5px;line-height:1.38">${LA.map(s=>'<li>'+s+'</li>').join('')}</ol>`,1,'Semua ada di YouTube <b>Tinoame</b>'],
+['13-18des-terbuka-untuk-siapa-pun','','Syarat peserta', `<div class="scr">Dayak, non-Dayak, campuran</div><div class="big" style="font-size:118px">Terbuka untuk<br><span style="color:var(--gold2)">siapa pun</span></div>${sp(16)}<div class="tx">asal siap menyanyikan lagu Dayak.</div>${sp(26)}${ls(['Asal kabupaten/kota di Kalimantan Barat','Usia 7–35 tahun (Junior 7–16 · Umum 17–35)','KTP / kartu pelajar, WhatsApp &amp; email aktif','Link Instagram &amp; TikTok, foto diri'],'c')}`,1],
+['14-19des-h1-gelombang1','','Gelombang 1', `<div class="cnt">1</div><div class="scr ctr" style="text-align:center;margin-top:-20px">hari lagi</div>${sp(14)}<div class="big" style="text-align:center;font-size:96px">Gelombang 1<br>ditutup besok</div>${sp(16)}<div class="tx" style="text-align:center">20 Desember 2026 · 23.59 WIB</div>`,1],
+['15-20des-hari-terakhir-gelombang1','','Gelombang 1', `<div class="scr">Jangan sampai terlewat</div><div class="big" style="font-size:150px">Hari ini<br><span style="color:var(--gold2)">terakhir</span></div>${sp(26)}<div class="gold" style="font-size:84px">Gelombang 1</div>${sp(22)}<div class="tx">Ditutup malam ini pukul <b>23.59 WIB</b>.</div>${sp(30)}<div class="card go" style="font-size:30px">Tertinggal? <b style="color:#fff">Gelombang 2</b> dibuka 21 Des 2026 – 3 Jan 2027.</div>`,1],
+['16-21des-gelombang2-dibuka','','Pendaftaran online', `<div class="scr">Kesempatan kedua!</div><div class="big">Pendaftaran<br>gelombang 2</div>${sp(18)}<div class="gold" style="font-size:96px">21 Des – 3 Jan 2027</div>${sp(40)}${kat}${sp(26)}<div class="tx">Terima kasih pendaftar Gelombang 1! Syarat tetap sama.</div>`,1],
+['17-22des-junior-panduan-ortu','anak','Kategori Junior', `<div class="scr">Untuk orang tua</div><div class="big" style="font-size:100px">Daftarkan<br><span style="color:var(--gold2)">si kecil</span></div>${sp(28)}${ls(['Usia 7–16 tahun, solo, Rp100.000','Isi nama &amp; hubungan orang tua/wali, centang persetujuan','Rekam di tempat terang &amp; tenang, anak santai','Acapella atau diiringi musik, tanpa mixing','Pilih lagu dari daftar kategori Junior'])}`,1],
+['18-23des-umum-duo-grup-band','','Kategori Umum', `<div class="scr">Ajak teman satu panggung</div><div class="big" style="font-size:120px">Duo, grup<br><span style="color:var(--gold2)">&amp; band</span></div>${sp(26)}${chips(['*Duo · 2','*Grup · 3–10','*Band · 2–12'])}${sp(24)}${ls(['Satu orang (ketua) mengisi formulir &amp; nama semua anggota','Satu pembayaran Rp150.000 untuk satu penampilan','Band wajib dengan musik, direkam live tanpa mixing'])}`,1],
+['19-24des-cek-status','','Sudah daftar?', `<div class="big" style="font-size:116px">Cek status<br><span style="color:var(--gold2)">&amp; nomor peserta</span></div>${sp(30)}${ls(['Buka <b>daftar.dayakidol.com</b> → Cek Status','Masukkan nomor pendaftaran (UMUM-001 / ANAK-001) + 4 angka terakhir WA','Lolos kurasi → <b>nomor peserta</b> muncul, bisa dicetak','Tekan tombol kirim video ke WhatsApp admin'])}`,1],
+['20-25des-natal','natal','Salam hangat', `<div class="bd ctr" style="display:flex;flex-direction:column;justify-content:center"><div class="scr" style="font-size:80px">Selamat</div><div class="gold" style="font-size:170px">Hari Natal</div><div class="big" style="font-size:90px;margin-top:10px">2026</div>${sp(40)}<div class="tx" style="max-width:820px;margin:0 auto">Kiranya damai dan sukacita Natal memenuhi setiap rumah dan setiap suara.</div>${sp(26)}<div class="tx" style="color:var(--gold2);font-weight:700">Keluarga besar Dayak Idol</div></div>`,0,'<b>@dayakidol</b>'],
+['21-26des-challenge','','Challenge', `<div class="scr">Nyanyi 15 detik!</div><div class="gold" style="font-size:104px;letter-spacing:2px">#DayakIdolS2<br>Challenge</div>${sp(34)}${ls(['Nyanyikan 15 detik lagu dari daftar audisi','Boleh acapella atau dengan alat musik','Sebut wilayahmu, tag <b>@dayakidol</b> + 3 teman'])}${sp(20)}<div class="tx" style="font-size:28px">Challenge bukan pendaftaran. Untuk ikut audisi, tetap daftar lewat QR.</div>`,1],
+['22-27des-faq-kesalahan','','FAQ', `<div class="big" style="font-size:96px">Jangan sampai<br><span style="color:var(--gold2)">gagal daftar</span></div>${sp(28)}${ls(['Transfer beda nominal kategori','Lupa gabung grup WhatsApp peserta','Video portrait atau di-mixing','Band tanpa musik','Kirim video sebelum dapat nomor peserta'],'x')}${sp(20)}<div class="tx" style="font-size:28px">1 nomor WA &amp; 1 email untuk 1 pendaftaran. Lagu tidak perlu dilaporkan.</div>`,1],
+['23-28des-tahapan','','Season 2', `<div class="scr">Semua berawal dari satu pendaftaran</div><div class="big" style="font-size:120px">Jalan menuju<br><span style="color:var(--gold2)">grand final</span></div>${sp(30)}${ls(['Seleksi video online','Audisi tatap muka dengan juri','Spekta','Showcase','Grand Final'])}${sp(20)}<div class="tx" style="font-size:28px">Jadwal menyusul · pantau grup WA &amp; live <b>@dayakidol</b></div>`,0,'<b>@dayakidol</b> · WA 0821-7888-898'],
+['24-29des-checklist','','Simpan ini', `<div class="big" style="font-size:100px">Checklist<br><span style="color:var(--gold2)">sebelum kirim</span></div>${sp(30)}${ls(['Kategori &amp; format penampilan benar','Data sesuai identitas, WA &amp; email aktif','Link Instagram &amp; TikTok','Foto diri &amp; foto identitas','Bukti transfer sesuai nominal','Junior: persetujuan orang tua/wali'],'c')}`,1],
+['25-30des-live-qna','','Live', `<div class="pill" style="background:#e2445c;border-color:#e2445c;color:#fff;align-self:flex-start">● LIVE</div>${sp(20)}<div class="big" style="font-size:130px">Tanya jawab<br><span style="color:var(--gold2)">pendaftaran</span></div>${sp(30)}<div class="gold" style="font-size:80px">Rabu, 30 Des · 19.30 WIB</div>${sp(26)}<div class="tx">Live Instagram &amp; TikTok <b>@dayakidol</b>. Demo isi formulir, cek status, dan syarat video. Siapkan pertanyaanmu!</div>`,1],
+['26-31des-resolusi-2027','','Tahun baru, panggung baru', `<div class="scr">Resolusi 2027-mu?</div><div class="big" style="font-size:146px">Naik<br>panggung</div><div class="gold" style="font-size:100px">Dayak Idol S2</div>${sp(34)}<div class="tx">Mulailah dengan mendaftar. Gelombang 2 ditutup <b>3 Januari 2027</b>.</div>`,1],
+['27-01jan-tahun-baru-h2','','H-2', `<div class="scr">Selamat Tahun Baru</div><div class="gold" style="font-size:200px">2027</div>${sp(10)}<div class="big" style="font-size:100px">Tahunnya<br>Season 2</div>${sp(34)}<div class="card go" style="font-size:34px"><b class="h" style="font-size:64px">2 hari lagi</b>Pendaftaran ditutup 3 Januari 2027, 23.59 WIB.</div>`,1],
+['28-02jan-h1-panggilan-terakhir','','Panggilan terakhir', `<div class="cnt">1</div><div class="scr" style="text-align:center;margin-top:-20px">hari lagi</div>${sp(14)}<div class="big" style="text-align:center;font-size:110px">Besok ditutup</div>${sp(16)}<div class="tx" style="text-align:center">Solo, duo, grup, band, atau kategori Junior.<br>3 Januari 2027 · 23.59 WIB</div>`,1],
+['29-03jan-hari-terakhir','','Gelombang 2', `<div class="scr">Kesempatan terakhir</div><div class="big" style="font-size:150px">Hari ini<br><span style="color:var(--gold2)">terakhir</span></div>${sp(26)}<div class="gold" style="font-size:80px">Ditutup 23.59 WIB</div>${sp(30)}${ls(['Transfer &amp; unggah bukti lebih awal','Setelah daftar, gabung grup WA','Tunggu nomor peserta, lalu kirim video'],'c')}`,1],
+];
+document.body.innerHTML=F.map(([id,tema,lbl,isi,qr,kiri])=>{
+  const body=isi.startsWith('<div class="ctr bd"')||isi.startsWith('<div class="bd ctr"')?isi:'<div class="bd">'+isi+'</div>';
+  return `<div class="f ${tema}" id="f${id}"><div class="halo" style="width:900px;height:900px;right:-300px;top:-260px"></div>
+<div class="hd"><img src="${LOGO}" alt="Dayak Idol"><div class="r"><span class="tag">SEASON 2</span><small>${lbl}</small></div></div>
+${body}
+<div class="ft"><div class="l">${parseInt(id)>=15&&qr?MP:''}${kiri||'<b>@dayakidol</b><br>Info: WA 0821-7888-898'}</div>${qr?`<div class="qr"><img src="${QR}" alt="QR"><span><b>Scan<br>untuk daftar</b>daftar.dayakidol.com</span></div>`:(parseInt(id)>=15?MP.replace('class="mp"','class="mp r"'):'')}</div></div>`}).join('');
+</script></body></html>

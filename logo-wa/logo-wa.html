@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Logo WhatsApp Dayak Idol S2</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;display:flex;flex-wrap:wrap;gap:30px;padding:30px}
+.t{width:1080px;height:1080px;position:relative;overflow:hidden;font-family:"Plus Jakarta Sans",sans-serif;--a:#0A1F5C;--b:#061440;--c:#1A3F9E;--g:#F5B70A;--g2:#FFD65A;
+ background:radial-gradient(75% 75% at 50% 38%,var(--c),var(--a) 55%,var(--b))}
+.t::before{content:"";position:absolute;inset:0;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cg fill='none' stroke='%23F5B70A' stroke-width='3'%3E%3Cpath d='M70 8 132 70 70 132 8 70Z'/%3E%3Cpath d='M70 38 102 70 70 102 38 70Z'/%3E%3C/g%3E%3Ccircle cx='70' cy='70' r='8' fill='%23F5B70A'/%3E%3C/svg%3E");background-size:140px}
+.ring{position:absolute;left:40px;top:40px;width:1000px;height:1000px;border-radius:50%;border:10px solid var(--g);box-shadow:0 0 0 6px rgba(0,0,0,.25),inset 0 0 0 16px rgba(255,214,90,.18)}
+.ring2{position:absolute;left:78px;top:78px;width:924px;height:924px;border-radius:50%;border:4px dashed rgba(255,214,90,.55)}
+.glow{position:absolute;left:190px;top:80px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(255,214,90,.42),rgba(245,183,10,.08) 55%,transparent 70%)}
+.logo{position:absolute;left:50%;top:105px;transform:translateX(-50%);height:490px;filter:drop-shadow(0 14px 22px rgba(0,0,0,.5))}
+.s2{position:absolute;left:50%;top:600px;transform:translateX(-50%);font:400 40px/1 Anton,sans-serif;letter-spacing:10px;color:var(--g2);white-space:nowrap;text-shadow:0 4px 10px rgba(0,0,0,.5)}
+.lab{position:absolute;left:50%;top:660px;transform:translateX(-50%);white-space:nowrap;text-align:center;padding:22px 64px 18px;border-radius:999px;
+ background:linear-gradient(180deg,#fff6cc,var(--g2) 35%,var(--g) 70%,#c48a00);border:6px solid #fff;box-shadow:0 16px 30px rgba(0,0,0,.45);color:var(--ink,#1c1400)}
+.lab b{display:block;font:400 112px/1 Anton,sans-serif;letter-spacing:4px;text-transform:uppercase}
+.lab small{display:block;margin-top:6px;font-weight:800;font-size:30px;letter-spacing:3px;text-transform:uppercase}
+.chk{position:absolute;right:250px;top:500px;width:150px;height:150px}
+/* varian */
+.admin{--a:#14110a;--b:#000;--c:#3a2d0c}
+.junior{--a:#8f1229;--b:#3d0711;--c:#d3304b;--ink:#4a0715}
+.umum{--a:#0A1F5C;--b:#061440;--c:#1f4fc2;--ink:#061440}
+.panitia{--a:#0d4a35;--b:#03190f;--c:#18805a;--ink:#06281b}
+.mini{position:absolute;left:50%;top:895px;transform:translateX(-50%);font-weight:800;font-size:28px;letter-spacing:6px;color:#fff;opacity:.85;white-space:nowrap;text-transform:uppercase}
+</style></head><body>
+<script>
+const V=[
+ {id:'admin',lab:'ADMIN',sub:'Admin Resmi Utama',mini:'WA 0821-7888-898'},
+ {id:'junior',lab:'JUNIOR',sub:'Grup Kategori Anak',mini:'Usia 7–16 tahun'},
+ {id:'umum',lab:'UMUM',sub:'Grup Kategori Umum',mini:'Solo · Duo · Grup · Band'},
+ {id:'panitia',lab:'PANITIA',sub:'Panitia & Intern',mini:'Tim Dayak Idol S2'}];
+document.body.innerHTML=V.map(v=>`<div class="t ${v.id}" id="${v.id}"><div class="glow"></div><div class="ring"></div><div class="ring2"></div>
+<img class="logo" src="../logo.png" alt=""><div class="s2">SEASON 2</div>
+${v.chk?`<svg class="chk" viewBox="0 0 100 100"><path d="M50 4l11 8 13-2 5 12 12 5-2 13 8 11-8 11 2 13-12 5-5 12-13-2-11 8-11-8-13 2-5-12-12-5 2-13-8-11 8-11-2-13 12-5 5-12 13 2Z" fill="#1d9bf0" stroke="#fff" stroke-width="4"/><path d="M30 51l13 13 27-28" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>`:''}
+<div class="lab"><b>${v.lab}</b><small>${v.sub}</small></div><div class="mini">${v.mini}</div></div>`).join('');
+</script></body></html>

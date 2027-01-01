@@ -1,0 +1,20 @@
+# rahasia
+.env
+.env.*
+*.key
+*.pem
+# hasil build / cache
+__pycache__/
+*.pyc
+*.bak
+node_modules/
+# paket ZIP (gabungan file yang sudah ada)
+*.zip
+# audio mix sementara (sudah ada di dalam video mp4)
+*.wav
+# draf & versi lama video
+DRAF-*.mp4
+video/cerita/hasil/arsip-*/
+video/klasemen-voting/arsip-*/
+video/lagu-audisi/tiktok-daftar-sekarang-lagu-audisi.mp4
+video/lagu-audisi/tiktok-daftar-sekarang-lagu-audisi-v2.mp4

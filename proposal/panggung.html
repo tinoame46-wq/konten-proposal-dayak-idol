@@ -1,0 +1,85 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:"Plus Jakarta Sans",sans-serif}
+.scene{width:900px;height:640px;position:relative;overflow:hidden;border-radius:28px}
+/* ---------- MEJA JURI ---------- */
+#meja{background:linear-gradient(180deg,#0b1430 0%,#13224d 55%,#0a1330 100%)}
+#meja .glow{position:absolute;left:50%;top:-180px;width:900px;height:520px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,214,90,.28),rgba(255,214,90,0));}
+#meja .wall{position:absolute;left:0;right:0;top:0;height:330px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 60px)}
+.chair{position:absolute;top:150px;width:150px;height:200px;border-radius:40px 40px 10px 10px;background:linear-gradient(180deg,#1c1c22,#09090c);box-shadow:inset 0 6px 0 rgba(255,255,255,.08)}
+.head{position:absolute;top:110px;width:96px;height:110px;border-radius:50% 50% 45% 45%;background:#2a2016}
+.body{position:absolute;top:205px;width:190px;height:160px;border-radius:70px 70px 0 0;background:#0e0e12}
+.table{position:absolute;left:40px;right:40px;top:330px;height:26px;background:linear-gradient(180deg,#f2efe6,#cfc9b8);border-radius:6px;box-shadow:0 4px 0 #a9a28d}
+.panel{position:absolute;left:60px;right:60px;top:356px;bottom:0;background:linear-gradient(180deg,#0A1F5C,#061440);border-top:6px solid #F5B70A;display:flex;align-items:center;justify-content:center;gap:46px}
+.panel .di{height:170px}
+.plate{background:#fff;border-radius:16px;padding:14px 22px;display:flex;align-items:center}
+.plate img{height:64px}
+.panel .x{font:400 54px/1 Anton;color:#FFD65A}
+.tumb{position:absolute;bottom:304px;width:62px;height:132px;border-radius:12px 12px 14px 14px;background:linear-gradient(90deg,#071a52 0%,#1A3F9E 35%,#2a56c4 48%,#0A1F5C 70%,#061440 100%);box-shadow:0 6px 10px rgba(0,0,0,.35)}
+.tumb::before{content:"";position:absolute;left:-2px;right:-2px;top:-20px;height:24px;border-radius:10px 10px 4px 4px;background:linear-gradient(90deg,#b9b9c0,#f4f4f6 45%,#8f8f98)}
+.tumb .lg{position:absolute;left:5px;right:5px;top:44px;height:30px;background:#fff;border-radius:5px;display:flex;align-items:center;justify-content:center}
+.tumb .lg img{width:48px}
+.tumb .ring{position:absolute;left:0;right:0;bottom:14px;height:5px;background:#F5B70A}
+.acr{position:absolute;bottom:304px;left:50%;transform:translateX(-50%);width:230px;height:120px;border-radius:10px;background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(235,240,255,.85));box-shadow:0 0 0 3px rgba(255,255,255,.5),0 10px 18px rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.acr img{width:180px}
+.acr p{font:800 13px/1 "Plus Jakarta Sans";letter-spacing:.14em;color:#0A1F5C}
+.acr::after{content:"";position:absolute;left:40px;right:40px;bottom:-10px;height:10px;background:#d8dce8;border-radius:0 0 6px 6px}
+.mic{position:absolute;bottom:304px;width:10px;height:90px;background:#222;border-radius:4px;transform-origin:bottom;transform:rotate(-18deg)}
+.mic::before{content:"";position:absolute;top:-22px;left:-8px;width:26px;height:34px;border-radius:13px;background:#333}
+.lab{position:absolute;left:28px;top:24px;background:#F5B70A;color:#061440;font:800 20px/1 "Plus Jakarta Sans";letter-spacing:.1em;text-transform:uppercase;padding:12px 18px;border-radius:99px}
+/* ---------- VIDEOTRON ---------- */
+#vt{background:radial-gradient(120% 70% at 50% 0%,#1d1340 0%,#090717 70%)}
+.beam{position:absolute;top:-40px;width:180px;height:620px;background:linear-gradient(180deg,rgba(255,214,90,.45),rgba(255,214,90,0));filter:blur(4px);transform-origin:top}
+.truss{position:absolute;left:40px;right:40px;top:40px;height:22px;background:repeating-linear-gradient(45deg,#777 0 3px,#333 3px 14px);border-top:3px solid #888;border-bottom:3px solid #888}
+.led{position:absolute;left:90px;right:90px;top:86px;height:330px;border:10px solid #111;border-radius:6px;background:linear-gradient(135deg,#1A3F9E,#0A1F5C 50%,#061440);overflow:hidden;display:flex;align-items:center;justify-content:center;gap:34px}
+.led::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,0) 55%,rgba(0,0,0,.28) 60%) 0 0/6px 6px;pointer-events:none}
+.led .di{height:230px}
+.led .t{color:#fff;text-align:left}
+.led .t h4{font:400 64px/0.95 Anton;text-transform:uppercase}
+.led .t h4 span{color:#FFD65A}
+.led .t p{font:400 30px/1.1 "Kaushan Script";color:#FFD65A;margin:10px 0 12px}
+.led .plate img{height:54px}
+.stage{position:absolute;left:0;right:0;top:440px;bottom:0;background:linear-gradient(180deg,#1b1b24,#050508)}
+.stage::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:#F5B70A;opacity:.85}
+.singer{position:absolute;left:765px;top:300px;transform:translateX(-50%) scale(.9);transform-origin:bottom;width:120px;height:250px}
+.singer .h{position:absolute;left:38px;top:0;width:44px;height:52px;border-radius:50%;background:#1a1410}
+.singer .b{position:absolute;left:10px;top:50px;width:100px;height:130px;border-radius:40px 40px 14px 14px;background:#0A1F5C;border:3px solid #F5B70A}
+.singer .b i{position:absolute;left:22px;top:30px;width:56px;height:22px;background:#fff;border-radius:4px;display:flex;align-items:center;justify-content:center}
+.singer .b i img{width:48px}
+.singer .l{position:absolute;top:176px;width:30px;height:74px;background:#111;border-radius:6px}
+.side{position:absolute;top:120px;width:70px;height:260px;background:linear-gradient(180deg,#222,#0c0c0c);border-radius:6px}
+.side::before,.side::after{content:"";position:absolute;left:12px;width:46px;height:46px;border-radius:50%;background:radial-gradient(#444 30%,#111 70%)}
+.side::before{top:40px}.side::after{top:150px}
+.crowd{position:absolute;bottom:-30px;width:110px;height:120px;border-radius:50% 50% 0 0;background:#000}
+</style></head><body>
+<div style="display:flex;gap:40px;padding:40px;width:1920px">
+<div class="scene" id="meja">
+  <div class="glow"></div><div class="wall"></div>
+  <div class="chair" style="left:120px"></div><div class="chair" style="left:375px"></div><div class="chair" style="left:630px"></div>
+  <div class="head" style="left:147px"></div><div class="head" style="left:402px"></div><div class="head" style="left:657px"></div>
+  <div class="body" style="left:100px"></div><div class="body" style="left:355px"></div><div class="body" style="left:610px"></div>
+  <div class="mic" style="left:230px"></div><div class="mic" style="left:700px"></div>
+  <div class="tumb" style="left:120px"><div class="lg"><img src="bk_white@3x.png"></div><div class="ring"></div></div>
+  <div class="tumb" style="left:258px;"><div class="lg"><img src="bk_white@3x.png"></div><div class="ring"></div></div>
+  <div class="acr"><p>JURI · DAYAK IDOL S2</p><img src="bk_trans@3x.png"></div>
+  <div class="tumb" style="left:578px"><div class="lg"><img src="bk_white@3x.png"></div><div class="ring"></div></div>
+  <div class="tumb" style="left:730px"><div class="lg"><img src="bk_white@3x.png"></div><div class="ring"></div></div>
+  <div class="table"></div>
+  <div class="panel"><img class="di" src="../logo.png"><span class="x">×</span><div class="plate"><img src="bk_white@3x.png"></div></div>
+  <div class="lab">Meja juri</div>
+</div>
+<div class="scene" id="vt">
+  <div class="beam" style="left:120px;transform:rotate(18deg)"></div>
+  <div class="beam" style="right:120px;transform:rotate(-18deg)"></div>
+  <div class="truss"></div>
+  <div class="side" style="left:14px"></div><div class="side" style="right:14px"></div>
+  <div class="led"><img class="di" src="../logo.png"><div class="t"><h4>Dayak Idol<br><span>Season 2</span></h4><p>bersama</p><div class="plate"><img src="bk_white@3x.png"></div></div></div>
+  <div class="stage"></div>
+  <div class="singer"><div class="h"></div><div class="b"><i><img src="bk_white@3x.png"></i></div><div class="l" style="left:26px"></div><div class="l" style="left:64px"></div></div>
+  <div class="crowd" style="left:40px"></div><div class="crowd" style="left:170px;height:100px"></div><div class="crowd" style="left:300px"></div><div class="crowd" style="left:490px;height:105px"></div><div class="crowd" style="left:620px"></div><div class="crowd" style="left:760px;height:110px"></div>
+  <div class="lab">Videotron panggung</div>
+</div>
+</div>
+</body></html>

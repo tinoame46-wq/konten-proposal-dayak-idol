@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1240px;height:1754px;background:#fff}
+.page{position:relative;width:1240px;height:1754px;background:#fff;overflow:hidden}
+.band{position:absolute;inset:0;}
+.inner{position:absolute;left:92px;top:92px;right:92px;bottom:92px;background:#fff;border-radius:6px;
+ box-shadow:0 0 0 5px #F5B70A,0 0 0 9px #8f1229,0 0 0 12px #e0697e}
+.wm{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:620px;opacity:.05}
+.logo{position:absolute;left:50%;top:118px;transform:translateX(-50%);height:230px;filter:drop-shadow(0 4px 6px rgba(10,31,92,.25))}
+.corner{position:absolute;width:150px;height:150px}
+</style></head><body><div class="page">
+<svg class="band" width="1240" height="1754" viewBox="0 0 1240 1754">
+ <defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#8f1229"/><stop offset=".5" stop-color="#d3304b"/><stop offset="1" stop-color="#8f1229"/></linearGradient>
+  <pattern id="mot" width="60" height="60" patternUnits="userSpaceOnUse">
+   <g fill="none" stroke="#ffb3c0" stroke-width="3" opacity=".55" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M30 6 L54 30 L30 54 L6 30 Z"/>
+    <path d="M30 18 L42 30 L30 42 L18 30 Z"/>
+    <path d="M30 30 h6 M0 0 l8 8 M60 0 l-8 8 M0 60 l8 -8 M60 60 l-8 -8"/>
+   </g>
+   <circle cx="30" cy="30" r="3" fill="#F5B70A"/>
+  </pattern>
+ </defs>
+ <rect width="1240" height="1754" fill="url(#g)"/>
+ <rect width="1240" height="1754" fill="url(#mot)"/>
+ <rect x="14" y="14" width="1212" height="1726" rx="10" fill="none" stroke="#F5B70A" stroke-width="3"/>
+ <rect x="24" y="24" width="1192" height="1706" rx="8" fill="none" stroke="#f4a3b1" stroke-width="1.5" opacity=".7"/>
+</svg>
+<div class="inner"></div>
+<!-- corner ornaments -->
+<svg class="corner" style="left:20px;top:20px" viewBox="0 0 150 150" id="c"><g>
+ <path d="M8 8 H90 L72 26 H26 V72 L8 90 Z" fill="#F5B70A"/>
+ <path d="M34 34 H70 L58 46 H46 V58 L34 70 Z" fill="#FFD65A"/>
+ <path d="M75 75 m-14 0 l14 -14 l14 14 l-14 14 z" fill="#F5B70A" stroke="#8f1229" stroke-width="3"/>
+ <path d="M90 8 q24 0 24 18 q0 12 -12 12 q-9 0 -9 -8" fill="none" stroke="#FFD65A" stroke-width="4" stroke-linecap="round"/>
+ <path d="M8 90 q0 24 18 24 q12 0 12 -12 q0 -9 -8 -9" fill="none" stroke="#FFD65A" stroke-width="4" stroke-linecap="round"/>
+</g></svg>
+<svg class="corner" style="right:20px;top:20px;transform:scaleX(-1)" viewBox="0 0 150 150"><use href="#c"/></svg>
+<svg class="corner" style="left:20px;bottom:20px;transform:scaleY(-1)" viewBox="0 0 150 150"><use href="#c"/></svg>
+<svg class="corner" style="right:20px;bottom:20px;transform:scale(-1,-1)" viewBox="0 0 150 150"><use href="#c"/></svg>
+
+<img class="logo" src="../logo.png">
+</div></body></html>

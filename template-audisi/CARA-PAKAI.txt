@@ -1,0 +1,23 @@
+CARA PAKAI BINGKAI VIDEO AUDISI ONLINE – DAYAK IDOL SEASON 2
+
+Isi folder:
+- png-transparan/  → bingkai siap pakai (1080x1920, bagian tengah bolong/transparan)
+    bingkai-umum-01 … 05, bingkai-junior-01 … 03 (sudah ada nama, nomor, wilayah)
+    bingkai-umum-kosong, bingkai-junior-kosong (untuk peserta baru, isi nama sendiri di aplikasi edit)
+- pratinjau/       → contoh tampilan (bukan untuk diedit)
+- template-audisi.html → sumber desain (data peserta bisa ditambah di sini)
+- gabung-video.sh  → gabung otomatis pakai ffmpeg
+
+CARA DI CAPCUT (HP / PC):
+1. Proyek baru, rasio 9:16.
+2. Masukkan video peserta (landscape) ke track utama.
+3. Tambahkan bingkai PNG peserta itu sebagai "Overlay", lalu besarkan sampai memenuhi layar 9:16.
+4. Pilih video peserta, kecilkan dan geser sampai pas di dalam kotak bergaris emas.
+   (Ukuran kotak: 1008 x 567 piksel, mulai dari kiri 36 px, atas 700 px.)
+5. Pastikan bingkai PNG ada di lapisan PALING ATAS, lalu ekspor 1080x1920.
+
+GABUNG OTOMATIS (komputer dengan ffmpeg):
+bash gabung-video.sh video-peserta.mp4 png-transparan/bingkai-umum-01.png hasil-umum-01.mp4
+
+Catatan: bagian bawah layar (sekitar 300 px terakhir) biasanya tertutup tulisan caption di TikTok/Reels,
+jadi nama & nomor peserta sengaja diletakkan tepat di bawah video.

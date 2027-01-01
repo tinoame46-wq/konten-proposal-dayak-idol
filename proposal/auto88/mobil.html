@@ -1,0 +1,55 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}body{background:#ccc}
+#m{width:1600px;height:760px;position:relative;overflow:hidden;background:linear-gradient(180deg,#EFE9DA 0%,#FBF8F0 62%,#d9d2c0 62.2%,#E7E1D0 100%);font-family:"Plus Jakarta Sans",sans-serif}
+svg{position:absolute;left:0;top:0}
+.lg{position:absolute}
+</style></head><body><div id="m">
+<svg width="1600" height="760" viewBox="0 0 1600 760">
+<defs>
+ <linearGradient id="paint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdfdfd"/><stop offset=".45" stop-color="#eef0f3"/><stop offset=".55" stop-color="#d9dde3"/><stop offset="1" stop-color="#b9bfc8"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a3550"/><stop offset=".5" stop-color="#121a2e"/><stop offset="1" stop-color="#1e2840"/></linearGradient>
+ <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#b98a22"/><stop offset=".5" stop-color="#f3d77c"/><stop offset="1" stop-color="#d9a92e"/></linearGradient>
+ <radialGradient id="tyre"><stop offset=".55" stop-color="#2b2b2b"/><stop offset="1" stop-color="#0d0d0d"/></radialGradient>
+ <radialGradient id="rim"><stop offset="0" stop-color="#f2f2f2"/><stop offset=".7" stop-color="#a9afb8"/><stop offset="1" stop-color="#6d737c"/></radialGradient>
+ <clipPath id="bodyclip"><path id="bp" d="M170 560 L162 430 Q160 330 215 280 L330 180 Q352 162 392 160 L980 160 Q1030 162 1068 192 L1215 310 Q1380 326 1432 372 Q1462 400 1460 470 L1456 548 Q1452 566 1430 568 L170 568 Z"/></clipPath>
+ <filter id="sh"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<ellipse cx="810" cy="640" rx="700" ry="34" fill="#000" opacity=".35" filter="url(#sh)"/>
+<use href="#bp" fill="url(#paint)"/>
+<g clip-path="url(#bodyclip)">
+ <!-- navy decal band -->
+ <path d="M160 470 C420 430 760 520 1100 420 C1250 380 1380 420 1470 400 L1470 570 L160 570Z" fill="#0A1F5C"/>
+ <path d="M160 452 C420 412 760 502 1100 402 C1250 362 1380 402 1470 382" stroke="url(#gold)" stroke-width="10" fill="none"/>
+ <path d="M160 488 C420 448 760 538 1100 438 C1250 398 1380 438 1470 418" stroke="#F5B70A" stroke-width="3" fill="none" opacity=".7"/>
+ <!-- motif -->
+ <g fill="none" stroke="#F5B70A" stroke-width="3" opacity=".35">
+  <path d="M260 520 290 490 320 520 290 550Z"/><path d="M340 520 370 490 400 520 370 550Z"/><path d="M420 525 450 495 480 525 450 555Z"/>
+ </g>
+ <path d="M162 330 L1470 330" stroke="#fff" stroke-width="6" opacity=".6"/>
+</g>
+<!-- windows -->
+<path d="M240 300 L340 205 Q356 192 384 190 L520 190 L520 318 L250 318Z" fill="url(#glass)"/>
+<path d="M538 190 L760 190 L760 318 L538 318Z" fill="url(#glass)"/>
+<path d="M778 190 L968 190 Q1010 192 1040 214 L1170 316 L778 318Z" fill="url(#glass)"/>
+<path d="M260 300 L340 222 L420 222 L320 312Z" fill="#fff" opacity=".08"/>
+<!-- pillars/door lines -->
+<path d="M770 180 L770 560 M530 180 L530 560 M1180 330 L1190 560" stroke="#8b929c" stroke-width="3" fill="none" opacity=".7"/>
+<path d="M690 350 h50 M1110 365 h50" stroke="#7a818b" stroke-width="7" stroke-linecap="round"/>
+<!-- lamps -->
+<path d="M1400 378 Q1440 392 1452 420 L1405 412Z" fill="#ffe7a3"/>
+<path d="M168 360 L200 360 L196 430 L164 430Z" fill="#c0262d"/>
+<!-- mirror -->
+<path d="M1150 300 q30 -14 50 0 l-8 22 h-36z" fill="#d4d8de"/>
+<!-- arches -->
+<circle cx="390" cy="566" r="98" fill="#1a1a1a"/><circle cx="1230" cy="566" r="98" fill="#1a1a1a"/>
+<g><circle cx="390" cy="574" r="84" fill="url(#tyre)"/><circle cx="390" cy="574" r="50" fill="url(#rim)"/><circle cx="390" cy="574" r="12" fill="#555"/></g>
+<g><circle cx="1230" cy="574" r="84" fill="url(#tyre)"/><circle cx="1230" cy="574" r="50" fill="url(#rim)"/><circle cx="1230" cy="574" r="12" fill="#555"/></g>
+<g stroke="#8a9099" stroke-width="7"><path d="M390 530 v88 M346 574 h88 M359 543 l62 62 M421 543 l-62 62"/><path d="M1230 530 v88 M1186 574 h88 M1199 543 l62 62 M1261 543 l-62 62"/></g>
+</svg>
+<img class="lg" src="../../logo.png" style="left:560px;top:345px;height:120px" alt="">
+<p class="lg" style="left:640px;top:360px;font:400 44px/1 Anton;color:#0A1F5C;letter-spacing:2px">DAYAK IDOL <span style="color:#b98a22">S2</span></p>
+<p class="lg" style="left:640px;top:412px;font:800 18px/1 'Plus Jakarta Sans';color:#0A1F5C;letter-spacing:.32em">OFFICIAL CAR</p>
+<img class="lg" src="auto88_trans.png" style="left:820px;top:446px;width:330px" alt="">
+<p class="lg" style="left:822px;top:528px;font:800 15px/1 'Plus Jakarta Sans';color:#FFD65A;letter-spacing:.24em">OFFICIAL TRANSPORTATION PARTNER</p>
+</div></body></html>

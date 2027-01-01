@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Konten IG edukasi & kemitraan Dayak Idol S2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1F5C;--navy2:#061440;--blue:#1A3F9E;--gold:#F5B70A;--gold2:#FFD65A;--sh:#7A4E00}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;display:flex;flex-wrap:wrap;gap:40px;padding:40px}
+.f{width:1080px;height:1440px;position:relative;overflow:hidden;color:#fff;font-family:"Plus Jakarta Sans",sans-serif;
+  background:radial-gradient(120% 70% at 78% 8%,var(--blue),var(--navy) 50%,var(--navy2));display:flex;flex-direction:column;padding:58px 80px 92px}
+.f.anak{background:radial-gradient(120% 70% at 78% 8%,#c0263f,#7a0f22 52%,#3d0711)}
+.f.natal{background:radial-gradient(120% 70% at 50% 30%,#1A3F9E,#0A1F5C 45%,#04102e)}
+.f::before{content:"";position:absolute;inset:0;opacity:.07;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cg fill='none' stroke='%23F5B70A' stroke-width='3'%3E%3Cpath d='M70 8 132 70 70 132 8 70Z'/%3E%3Cpath d='M70 38 102 70 70 102 38 70Z'/%3E%3Cpath d='M0 0 20 20M140 0 120 20M0 140 20 120M140 140 120 120'/%3E%3C/g%3E%3Ccircle cx='70' cy='70' r='8' fill='%23F5B70A'/%3E%3C/svg%3E");background-size:140px}
+.f::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='34'%3E%3Crect width='68' height='34' fill='%23061440'/%3E%3Cpath d='M0 34 17 6 34 34 51 6 68 34' fill='none' stroke='%23F5B70A' stroke-width='4'/%3E%3Cpath d='M34 12 42 20 34 28 26 20Z' fill='%23FFD65A'/%3E%3C/svg%3E") repeat-x;border-top:4px solid var(--gold)}
+.f.anak::after{filter:hue-rotate(0deg)}
+.halo{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,214,90,.45),rgba(245,183,10,.08) 55%,transparent 70%);pointer-events:none}
+.hd{position:relative;display:flex;justify-content:space-between;align-items:flex-start}
+.hd img{height:224px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.hd .r{text-align:right;padding-top:14px}
+.tag{display:inline-block;font:400 34px/1 Anton,sans-serif;letter-spacing:4px;padding:14px 26px 12px;border-radius:99px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1400}
+.hd .r small{display:block;margin-top:14px;font-weight:700;font-size:26px;color:#cfdaff}
+.f.anak .hd .r small{color:#ffd9df}
+.bd{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
+.big{font:400 124px/.95 Anton,sans-serif;text-transform:uppercase;letter-spacing:1px;text-shadow:0 8px 24px rgba(0,0,0,.35)}
+.gold{font:400 120px/1 Anton,sans-serif;text-transform:uppercase;letter-spacing:4px;background:linear-gradient(180deg,#fffbe6,#ffe27a 30%,#f5b70a 52%,#b97800 56%,#ffd65a 82%,#fff1b0);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 7px 0 #7a4e00)}
+.scr{font:400 64px/1.15 "Kaushan Script",cursive;color:var(--gold2)}
+.tx{font-size:34px;line-height:1.45;color:#dbe4ff;font-weight:500}
+.f.anak .tx{color:#ffe3e8}
+.tx b{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:16px}
+.chips span{font-size:32px;font-weight:700;padding:14px 28px;border-radius:99px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.22)}
+.chips span.g{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1400;border-color:transparent}
+.ls{list-style:none;display:grid;gap:14px}
+.ls li{display:flex;gap:24px;align-items:center;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.15);border-radius:24px;padding:15px 26px;font-size:30px;font-weight:600;line-height:1.3}
+.ls li i{flex:none;width:52px;height:52px;border-radius:16px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1400;display:grid;place-items:center;font:400 34px/1 Anton,sans-serif;font-style:normal}
+.ls.x li i{background:#e2445c;color:#fff}
+.ls.c li i{background:#fff;color:var(--navy);font-size:36px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border-radius:30px;padding:32px 32px 30px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.18);font-size:28px;line-height:1.45;color:#dbe4ff}
+.card b.h{display:block;font:400 56px/1 Anton,sans-serif;color:#fff;margin-bottom:12px;text-transform:uppercase}
+.card.an{background:linear-gradient(160deg,rgba(192,38,63,.55),rgba(122,15,34,.55));border-color:#ff8fa3}
+.card.go{background:rgba(245,183,10,.15);border-color:var(--gold2)}
+.card.go b.h{color:var(--gold2)}
+.ft{position:relative;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:36px}
+.ft .l{white-space:nowrap;font-size:28px;line-height:1.6;color:#cfdaff;font-weight:600}
+.f.anak .ft .l{color:#ffd9df}
+.ft .l b{color:var(--gold2);font-size:32px}
+.qr{display:flex;align-items:center;gap:22px;background:#fff;color:var(--navy);border-radius:30px;padding:18px 30px 18px 18px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.qr img{width:210px;height:210px;display:block}
+.qr span{font-size:26px;font-weight:700;line-height:1.35}
+.qr span b{display:block;font:400 42px/1.05 Anton,sans-serif;text-transform:uppercase;margin-bottom:8px}
+.pill{align-self:flex-start;display:inline-block;font-weight:800;font-size:30px;padding:12px 26px;border-radius:99px;background:rgba(255,255,255,.12);border:2px solid var(--gold2);color:var(--gold2)}
+.cnt{font:400 500px/.8 Anton,sans-serif;text-align:center;background:linear-gradient(180deg,#fffbe6,#ffd65a 45%,#f5b70a 55%,#b97800);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 12px 0 #7a4e00);margin-bottom:40px}
+.lagu{columns:2;column-gap:30px;font-size:25px;line-height:1.5;font-weight:600;color:#e6ecff}
+.lagu li{break-inside:avoid;margin-left:34px}
+.lagu li::marker{color:var(--gold2);font-weight:800}
+.vs{display:grid;grid-template-columns:210px 1fr 1fr;border-radius:28px;overflow:hidden;border:2px solid rgba(255,255,255,.18);font-size:27px;line-height:1.35}
+.vs div{padding:20px 22px;border-bottom:2px solid rgba(255,255,255,.1)}
+.vs .k{font-weight:800;color:#9fb3ea;background:rgba(0,0,0,.15)}
+.vs .s1{background:rgba(255,255,255,.04);color:#cfd8f5}
+.vs .s2{background:rgba(245,183,10,.14);color:#fff;font-weight:700}
+.vs .th{font:400 40px/1 Anton,sans-serif;color:#fff;background:rgba(0,0,0,.25)}
+.vs .th.g{color:var(--gold2)}
+.ctr{text-align:center;align-items:center}
+.lg-big{height:520px;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))}
+.mp{margin-bottom:18px}
+.mp small{display:block;font:400 22px/1 Anton,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--gold2);margin-bottom:10px}
+.mp div{display:flex;gap:14px}
+.mp.r{margin-bottom:0;text-align:right}.mp.r div{justify-content:flex-end}
+.mp img{width:96px;height:96px;border-radius:18px;background:#000;border:3px solid var(--gold);object-fit:contain;padding:3px;box-shadow:0 8px 18px rgba(0,0,0,.4)}
+.big2{font:400 92px/.98 Anton,sans-serif;text-transform:uppercase;text-shadow:0 8px 24px rgba(0,0,0,.35)}
+.tl{display:grid;gap:12px}
+.tl div{display:flex;gap:22px;align-items:center;font-size:29px;font-weight:600;line-height:1.3}
+.tl div b{flex:none;width:200px;font:400 34px/1 Anton,sans-serif;color:var(--gold2);text-transform:uppercase}
+</style><style>
+.f.gelap{background:radial-gradient(120% 70% at 78% 8%,#3a2d0c,#14110a 52%,#000)}
+.f.hijau{background:radial-gradient(120% 70% at 78% 8%,#18805a,#0d4a35 52%,#03190f)}
+.f.gelap .hd .r small,.f.hijau .hd .r small{color:#f3e6c0}
+.bub{max-width:760px;font-size:31px;font-weight:600;line-height:1.35;padding:20px 28px;border-radius:30px 30px 30px 8px;background:#fff;color:#0A1F5C;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.bub small{display:block;font-size:20px;font-weight:700;color:#7a88b8;margin-bottom:4px}
+.bub.r{align-self:flex-end;border-radius:30px 30px 8px 30px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1c1400}
+.coret{display:grid;gap:14px}
+.coret div{display:flex;align-items:center;gap:22px;font-size:34px;font-weight:700;color:#cfd8f5}
+.coret div span.e{width:66px;height:66px;flex:none;border-radius:18px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:36px}
+.coret div s{text-decoration-color:#e2445c;text-decoration-thickness:4px}
+.coret div em{font-style:normal;font-weight:600;font-size:28px;color:#9fb3ea}
+.ben{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ben div{border-radius:24px;padding:22px 24px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.16);font-size:26px;line-height:1.35;color:#dbe4ff}
+.ben div b{display:block;font-size:30px;color:#fff;margin-bottom:6px}
+.ben div i{font-style:normal;font-size:40px;display:block;margin-bottom:6px}
+.vs.k2{grid-template-columns:180px 1fr 1fr;font-size:25px}.vs.k2 div{padding:15px 20px}
+</style></head><body>
+<script>
+const QR='../qr.png', LOGO='../logo.png';
+const MP='<div class="mp"><small>Media Partner Official</small><div><img src="media-partner/mp-folkkh.png" alt="FOLK.KH"><img src="media-partner/mp-sekadau-update.png" alt="Sekadau Update"><img src="media-partner/mp-ppdk-official.png" alt="PPDK Official"></div></div>';
+const LU=['Bujang Kanyi','Buntat Gawai','Akaidai','Dara Lemau','Tumas Pas','Kedirik','Iyang Kerabat','Bukit Kujau','Nyampeatn Cinta','Ahe ke Cinta Nian','Aku Meh Dik','Di Dudi Ikau Belaki','Waktu SMA','Agik Sayang Sayangnya','Idupku Idupnyu','Tuak vs Arak','Nuan Pengandal Atiku','Kolok Kolok','Jinya Jinya','Mati Salai','Gajah','Anang Mabuk','Info Gawai','Nerampak Rampuk Resam',"We' Ipon",'Angkamor'];
+const LA=['Panglima Burong','Joget Iban','Hari Hari Mengumpan Babi','Tanah Kita Dayak','Ngidup Diri','Landak Barenyah','Pantun Batu Jato',"Kasih Sayang Uwe'",'Pantun Ketapang Sejahtera','Ensaid Panjang','Pantun Tiktok','Balai Agas','Ngabang Ke Sarawak Malaysia','Nada Cinta Sanggau','Inje Diri Ka Rumah Radakng','Dek Kumang Gawai','Slamat Nyambut Ari Gawai','Hepi Ba Ari Gawai','Ari Gawai Ohha','Sungai Utik','Sabah Sabah','Nabau Puaka'];
+const W=[['Wilayah 1',['Kapuas Hulu','Sintang','Melawi','Sekadau','Sanggau']],['Wilayah 2',['Landak','Bengkayang','Mempawah','Singkawang','Sambas']],['Wilayah 3',['Pontianak','Kubu Raya']],['Wilayah 4',['Ketapang','Kayong Utara']]];
+const ls=(a,c='')=>'<ul class="ls '+c+'">'+a.map((x,i)=>'<li><i>'+(c==='x'?'✕':c==='c'?'✓':i+1)+'</i><span>'+x+'</span></li>').join('')+'</ul>';
+const chips=a=>'<div class="chips">'+a.map(x=>x[0]==='*'?'<span class="g">'+x.slice(1)+'</span>':'<span>'+x+'</span>').join('')+'</div>';
+const sp=h=>'<div style="height:'+h+'px"></div>';
+const kat='<div class="cards"><div class="card"><b class="h">Umum</b>17–35 tahun<br>Solo · Duo · Grup · Band<br><b style="color:#fff">Rp100.000</b></div><div class="card an"><b class="h">Junior</b>7–16 tahun<br>Solo<br><b style="color:#fff">Rp50.000</b></div></div>';
+
+const F=[
+['36-promo-g2-hadiah-20-juta','','Gelombang 2 dibuka', `<div class="scr" style="font-size:56px">Saatnya tunjukkan bakatmu!</div><div class="big" style="font-size:80px">Total hadiah senilai</div><div class="gold" style="font-size:176px;line-height:1.02">Rp20 juta</div>${sp(20)}<div class="cards"><div class="card"><b class="h">Umum</b>Usia 17–35 tahun<br>Solo · Duo · Grup · Band</div><div class="card an"><b class="h">Junior</b>Usia 7–16 tahun<br>Solo</div></div>${sp(24)}<div class="tl"><div><b>📅 Desember</b>Pendaftaran &amp; pengiriman video audisi</div><div><b>🎤 Januari</b>Kompetisi &amp; audisi dimulai</div></div>${sp(16)}<div class="tx" style="font-size:24px;color:#b9c6ee">Ketentuan kompetisi &amp; biaya pendaftaran dapat dilihat di situs resmi.</div>`,1,'<b>daftar.dayakidol.com</b><br>Info: WA 0821-7888-898'],
+['37-promo-g2-bakatmu-bersinar','gelap','Gelombang 2 dibuka', `<div class="scr" style="font-size:58px">Dayak Idol Season 2</div><div class="big" style="font-size:100px">Saatnya bakatmu<br><span style="color:var(--gold2)">bersinar!</span></div>${sp(22)}<div class="tx" style="font-size:33px">Punya <b>suara khas</b>? Punya <b>keberanian tampil</b> di panggung? Sekarang kesempatanmu menjadi bagian dari Dayak Idol Season 2!</div>${sp(24)}<div class="card go" style="font-size:29px"><b class="h" style="font-size:46px">Bukan sekadar kompetisi</b>Dayak Idol menjadi ruang untuk <b style="color:#fff">mengembangkan bakat dan kreativitas musik</b>.</div>${sp(22)}${chips(['*🏆 Total hadiah senilai Rp20 juta','Umum 17–35 th','Junior 7–16 th'])}`,1,'<b>daftar.dayakidol.com</b><br>Info: WA 0821-7888-898'],
+];
+document.body.innerHTML=F.map(([id,tema,lbl,isi,qr,kiri])=>{
+  const body=isi.startsWith('<div class="ctr bd"')||isi.startsWith('<div class="bd ctr"')?isi:'<div class="bd">'+isi+'</div>';
+  return `<div class="f ${tema}" id="f${id}"><div class="halo" style="width:900px;height:900px;right:-300px;top:-260px"></div>
+<div class="hd"><img src="${LOGO}" alt="Dayak Idol"><div class="r"><span class="tag">SEASON 2</span><small>${lbl}</small></div></div>
+${body}
+<div class="ft"><div class="l">${qr?MP:''}${kiri||'<b>@dayakidol</b><br>Info: WA 0821-7888-898'}</div>${qr?`<div class="qr"><img src="${QR}" alt="QR"><span><b>Scan<br>untuk daftar</b>daftar.dayakidol.com</span></div>`:MP.replace('class="mp"','class="mp r"')}</div></div>`}).join('');
+</script></body></html>
